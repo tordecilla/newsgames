@@ -1,0 +1,638 @@
+{
+  "id": "quiz-52f96d75-9e33-4b3c-a3b1-c0b38681c550-2cc4f12b7bcb1a10",
+  "number": 3,
+  "title": "November 26, 2026",
+  "date": "2026-11-26",
+  "anchor": {
+    "id": "alaska-purchase-treaty-1867",
+    "title": "A price on Alaska",
+    "year": 1867,
+    "dateLabel": "",
+    "detail": "William H. Seward and Russia’s envoy signed a treaty agreeing that the United States would pay $7.2 million for Alaska.",
+    "category": "Diplomacy",
+    "illustration": {
+      "description": "A stylized Alaska silhouette with its sweeping island chain beside a stack of gold coins.",
+      "paths": [
+        {
+          "d": "M61 40L81 30L103 33L120 24L143 33L160 34L160 86L173 101L185 105L193 121L207 136L201 145L185 130L175 115L158 109L146 97L132 97L119 105L107 102L98 114L87 118L79 130L65 135L54 132L68 122L76 108L69 99L52 101L44 91L51 79L43 68L56 63L50 52Z",
+          "fill": "#b6c6b7"
+        },
+        {
+          "d": "M61 135L51 141L44 140L49 135ZM36 144L29 148L24 146L30 142ZM76 135L70 142L65 140Z",
+          "fill": "#b6c6b7"
+        },
+        {
+          "d": "M81 82L99 56L117 82L130 65L146 88Z",
+          "fill": "#d0d0bd"
+        },
+        {
+          "d": "M91 68L99 56L108 69L100 66ZM123 75L130 65L137 77L130 73Z",
+          "fill": "#fbf5e5"
+        },
+        {
+          "d": "M164 61V77C164 87 210 87 210 77V61Z",
+          "fill": "#e8b44e"
+        },
+        {
+          "d": "M164 61A23 8 0 1 0 210 61A23 8 0 1 0 164 61Z",
+          "fill": "#f1d591"
+        },
+        {
+          "d": "M164 70C174 78 200 78 210 70M173 78V81M184 79V84M197 78V82",
+          "fill": "none"
+        },
+        {
+          "d": "M174 45V58C174 67 214 67 214 58V45Z",
+          "fill": "#e8b44e"
+        },
+        {
+          "d": "M174 45A20 7 0 1 0 214 45A20 7 0 1 0 174 45Z",
+          "fill": "#f1d591"
+        },
+        {
+          "d": "M185 45Q194 40 203 45Q194 50 185 45",
+          "fill": "none"
+        }
+      ]
+    },
+    "points": 3,
+    "source": "https://www.archives.gov/milestone-documents/check-for-the-purchase-of-alaska",
+    "related": [
+      {
+        "text": "Alaska’s purchase offers another way to think about territory changing hands through agreements between governments. The National Archives preserves the treaty establishing the $7.2 million deal. In “Why did the Philippines have two Independence days?”, the hosts briefly compare Alaska’s price with the Philippine transaction, then explore the tension between declaring independence and having sovereignty recognized. Listen for their discussion of why a flag-raising alone does not settle the question of independence.",
+        "linkText": "Why did the Philippines have two Independence days?",
+        "url": "https://shows.acast.com/teka-teka/episodes/648288f71899590011bac9c1"
+      }
+    ],
+    "podcast": {
+      "acastUrl": "https://shows.acast.com/teka-teka/episodes/648288f71899590011bac9c1",
+      "spotifyUrl": "https://open.spotify.com/episode/1DPwHEtKq8KDj2lN0yCrnb",
+      "preferred": "acast"
+    }
+  },
+  "events": [
+    {
+      "id": "un-disability-rights-convention-2006",
+      "title": "Inclusion on the world stage",
+      "year": 2006,
+      "dateLabel": "",
+      "detail": "The UN General Assembly adopted the Convention on the Rights of Persons with Disabilities, whose provisions include combating stereotypes and encouraging media portrayals that respect disabled people’s rights and dignity.",
+      "category": "Human rights",
+      "art": "torch",
+      "illustration": {
+        "description": "An open rights document with an accessibility emblem",
+        "paths": [
+          {
+            "d": "M41 39Q79 29 119 44Q159 29 199 39V140Q159 130 119 145Q79 130 41 140Z",
+            "fill": "#fbf5e5"
+          },
+          {
+            "d": "M119 44V145M54 56H100M54 69H96M54 82H101M54 115H100M54 127H94M140 119H182M140 131H174",
+            "fill": "none"
+          },
+          {
+            "d": "M162 61A7 7 0 1 1 148 61A7 7 0 1 1 162 61Z",
+            "fill": "#e8b44e"
+          },
+          {
+            "d": "M155 73V93H173L183 109M156 83H173M148 86A18 18 0 1 0 173 103",
+            "fill": "none"
+          }
+        ]
+      },
+      "points": 3,
+      "source": "https://treaties.un.org/doc/source/docs/A_RES_61_106-E.pdf",
+      "related": [
+        {
+          "text": "In “This comic book writer breaks the stigma around autism,” Bambi Eloriaga-Amago explains why she chose comics to share her family’s experience of understanding and accepting their autistic son. Listen for how she uses humor, emotional shifts and candid storytelling to invite understanding. That creative effort echoes Article 8 of the UN convention, which calls for combating disability stereotypes and encouraging respectful media portrayals. [Read Article 8](https://treaties.un.org/doc/source/docs/A_RES_61_106-E.pdf).",
+          "linkText": "This comic book writer breaks the stigma around autism",
+          "url": "https://shows.acast.com/teka-teka/episodes/64d499a6af8fd800115fb786"
+        }
+      ],
+      "podcast": {
+        "acastUrl": "https://shows.acast.com/teka-teka/episodes/64d499a6af8fd800115fb786",
+        "spotifyUrl": "https://open.spotify.com/episode/0jeH1kRDDzqSE8HJNCSifO",
+        "preferred": "acast"
+      }
+    },
+    {
+      "id": "fcc-established-1934",
+      "title": "A new referee for the airwaves",
+      "year": 1934,
+      "dateLabel": "",
+      "detail": "The United States created the Federal Communications Commission through the Communications Act, bringing radio and telephone oversight under a new independent agency.",
+      "category": "Media and communications",
+      "art": "satellite",
+      "illustration": {
+        "description": "A radio microphone broadcasting across the airwaves",
+        "paths": [
+          {
+            "d": "M98 49C98 19 143 19 143 49V92C143 119 98 119 98 92Z",
+            "fill": "#b6c6b7"
+          },
+          {
+            "d": "M106 46H135M106 57H135M106 68H135M106 79H135M106 90H135",
+            "fill": "none"
+          },
+          {
+            "d": "M86 82V94C86 140 156 140 156 94V82M121 127V148M97 150H145",
+            "fill": "none"
+          },
+          {
+            "d": "M67 54Q47 73 67 94M51 39Q15 73 51 109M174 54Q194 73 174 94M190 39Q226 73 190 109",
+            "fill": "none"
+          }
+        ]
+      },
+      "points": 3,
+      "source": "https://www.archives.gov/research/guide-fed-records/groups/173.html",
+      "related": [
+        {
+          "text": "Who gets to reach an audience—and who sets the rules? The FCC’s creation brought radio and telephone oversight into a new U.S. agency. For a Philippine perspective on broadcasting’s regulatory hurdles, listen to The many hoops ABS-CBN and TV5 will have to jump through. The episode examines ABS-CBN’s shift toward content production, scrutiny of the proposed partnership, and what a wider channel lineup could offer viewers.",
+          "linkText": "The many hoops ABS-CBN and TV5 will have to jump through",
+          "url": "https://shows.acast.com/teka-teka/episodes/a1550b9b-af0e-401e-a052-aef500a62df1"
+        }
+      ],
+      "podcast": {
+        "acastUrl": "https://shows.acast.com/teka-teka/episodes/a1550b9b-af0e-401e-a052-aef500a62df1",
+        "spotifyUrl": "https://open.spotify.com/episode/6gwFAJi0lksy9WSlnqV55k",
+        "preferred": "acast"
+      }
+    },
+    {
+      "id": "popayan-gastronomy-2005",
+      "title": "A city’s recipes earn world recognition",
+      "year": 2005,
+      "dateLabel": "",
+      "detail": "Colombia’s Popayán became UNESCO’s first City of Gastronomy, bringing its local culinary traditions into the Creative Cities Network.",
+      "category": "Culture",
+      "illustration": {
+        "description": "Popayán’s pipián empanadas and a banana-leaf tamal arranged on a serving platter",
+        "paths": [
+          {
+            "d": "M26 115A94 38 0 1 0 214 115A94 38 0 1 0 26 115Z",
+            "fill": "#d0d0bd"
+          },
+          {
+            "d": "M37 114A83 27 0 1 0 203 114A83 27 0 1 0 37 114Z",
+            "fill": "#fbf5e5"
+          },
+          {
+            "d": "M117 58L171 46L198 86L145 106L119 87Z",
+            "fill": "#7e9a7c"
+          },
+          {
+            "d": "M117 58L155 75L198 86M155 75L145 106M171 46L155 75L119 87",
+            "fill": "none"
+          },
+          {
+            "d": "M135 53L179 94M126 70L185 64",
+            "fill": "none"
+          },
+          {
+            "d": "M45 91Q72 44 109 79Q91 119 45 91Z",
+            "fill": "#e8b44e"
+          },
+          {
+            "d": "M50 91Q84 107 105 80M55 93L58 87M66 97L68 91M78 97L79 91M89 93L88 87M99 86L95 82",
+            "fill": "none"
+          },
+          {
+            "d": "M79 119Q111 73 146 112Q124 149 79 119Z",
+            "fill": "#f1d591"
+          },
+          {
+            "d": "M84 120Q119 136 142 113M91 124L93 118M103 128L104 121M116 127L115 120M128 123L125 117M137 117L132 113",
+            "fill": "none"
+          },
+          {
+            "d": "M159 114L165 138Q183 149 200 137L205 114Z",
+            "fill": "#d8c49c"
+          },
+          {
+            "d": "M159 114A23 9 0 1 0 205 114A23 9 0 1 0 159 114Z",
+            "fill": "#e7b6a2"
+          },
+          {
+            "d": "M169 113L174 111M181 117L185 113M192 111L196 114",
+            "fill": "none"
+          }
+        ]
+      },
+      "points": 3,
+      "source": "https://popayan.gov.co/SecretariasyEntidades/Turismo/Paginas/Reconocimientos-UNESCO.aspx",
+      "related": [
+        {
+          "text": "Before Iloilo’s recognition, Popayán pioneered UNESCO’s City of Gastronomy designation, as its municipal government records. Both stories invite listeners to consider food as cultural heritage. In Sounds like 2023 (Part 2), the closing segment features food scholar Ige Ramos explaining the Visayan, Spanish and Chinese influences on Ilonggo cuisine, alongside discussion of markets, fishing and heirloom recipes. Listen for how those everyday practices underpin a city’s culinary identity.",
+          "linkText": "Sounds like 2023 (Part 2)",
+          "url": "https://shows.acast.com/teka-teka/episodes/6586988cb17f7900171841cb"
+        }
+      ],
+      "podcast": {
+        "acastUrl": "https://shows.acast.com/teka-teka/episodes/6586988cb17f7900171841cb",
+        "spotifyUrl": "https://open.spotify.com/episode/1S8ZkI39EbSYPLLafQg8tA",
+        "preferred": "acast"
+      }
+    },
+    {
+      "id": "nicola-adams-first-olympic-boxing-gold",
+      "title": "A first in the Olympic ring.",
+      "year": 2012,
+      "dateLabel": "",
+      "detail": "At the London Games, Britain’s Nicola Adams became the first woman to win Olympic boxing gold.",
+      "category": "Sports",
+      "art": "torch",
+      "illustration": {
+        "description": "A pair of boxing gloves with tied wrist laces",
+        "paths": [
+          {
+            "d": "M48 87C34 54 49 29 77 32C99 31 105 49 101 73C113 61 124 72 117 88L104 113L64 117Z",
+            "fill": "#e7b6a2"
+          },
+          {
+            "d": "M61 115L104 111L108 140L68 146Z",
+            "fill": "#e8b44e"
+          },
+          {
+            "d": "M139 79C129 49 140 30 161 31C188 29 202 51 193 81L182 112L143 108L129 89C120 75 133 66 139 79Z",
+            "fill": "#b6c6b7"
+          },
+          {
+            "d": "M143 108L183 113L178 144L137 136Z",
+            "fill": "#d8c49c"
+          },
+          {
+            "d": "M77 123L94 133M93 120L78 137M150 119L168 134M170 120L150 130M109 148Q121 164 138 148",
+            "fill": "none"
+          }
+        ]
+      },
+      "points": 3,
+      "source": "https://www.olympics.com/ioc/news/women-and-sport-leaping-forward",
+      "related": [
+        {
+          "text": "Adams’s victory marked a milestone for women in boxing. In Get to know trailblazing boxer and mother Josie Gabuco, hear a Filipina athlete describe returning to training after becoming a mother, challenging the idea that boxing is only for men, and calling for better support for athlete mothers and girls entering the sport.",
+          "linkText": "Get to know trailblazing boxer and mother Josie Gabuco",
+          "url": "https://shows.acast.com/teka-teka/episodes/65fd1a71b5218f0017fc474b"
+        }
+      ],
+      "podcast": {
+        "acastUrl": "https://shows.acast.com/teka-teka/episodes/65fd1a71b5218f0017fc474b",
+        "spotifyUrl": "https://open.spotify.com/episode/3aPwDXuc4Y5MYMNCiZj1E0",
+        "preferred": "acast"
+      }
+    },
+    {
+      "id": "great-moon-hoax-1835",
+      "title": "Bat-men make the headlines",
+      "year": 1835,
+      "dateLabel": "",
+      "detail": "New York’s Sun began the Great Moon Hoax: a newspaper series falsely crediting astronomer John Herschel with discoveries that included lunar animals and winged humanoids.",
+      "category": "Media",
+      "illustration": {
+        "description": "An imaginary winged lunar inhabitant stands on a cratered moon beside a telescope, evoking the Great Moon Hoax.",
+        "paths": [
+          {
+            "d": "M28 135Q58 111 90 124Q119 103 149 122Q181 111 212 138L212 153L28 153Z",
+            "fill": "#d0d0bd"
+          },
+          {
+            "d": "M45 139A17 5 0 1 0 79 139A17 5 0 1 0 45 139ZM135 141A13 4 0 1 0 161 141A13 4 0 1 0 135 141Z",
+            "fill": "#c8bba4"
+          },
+          {
+            "d": "M100 72Q76 41 38 44L48 77Q59 64 71 83Q82 72 98 96ZM118 72Q141 40 178 44L169 77Q157 63 145 83Q133 72 120 96Z",
+            "fill": "#b6c6b7"
+          },
+          {
+            "d": "M43 47L98 86M49 76L83 69M174 47L120 86M168 76L137 69",
+            "fill": "none"
+          },
+          {
+            "d": "M98 69Q109 63 120 69L125 102L117 115L119 134L109 134L108 112L103 134L93 134L98 109L92 98Z",
+            "fill": "#d8c49c"
+          },
+          {
+            "d": "M98 48L100 37L107 44L116 38L120 51L118 65Q108 74 99 64Z",
+            "fill": "#d8c49c"
+          },
+          {
+            "d": "M103 55L105 55M113 55L115 55M106 63Q110 65 113 62",
+            "fill": "none"
+          },
+          {
+            "d": "M163 96L200 75L207 87L170 108Z",
+            "fill": "#e8b44e"
+          },
+          {
+            "d": "M158 95L165 91L174 108L167 112ZM198 74L204 71L212 86L207 90Z",
+            "fill": "#b8cab7"
+          },
+          {
+            "d": "M184 101L184 115M184 115L167 142M184 115L198 142M184 115L183 144",
+            "fill": "none"
+          },
+          {
+            "d": "M47 25L47 33M43 29L51 29M148 21L148 29M144 25L152 25",
+            "fill": "none"
+          }
+        ]
+      },
+      "points": 3,
+      "source": "https://clements.umich.edu/publication/the-heavens/life-on-the-moon/",
+      "related": [
+        {
+          "text": "The Sun’s lunar stories borrowed credibility from supposed scientific publications and John Herschel’s name—a reminder that impressive credentials within a story still need checking. In “Paano ko kakausapin ang kamag-anak kong nagsha-share ng fake news?”, the discussion turns to the personal challenge of correcting relatives: reconnect through shared memories, remain respectful, and explain how you established that a claim was false. Listen for practical ways to discuss evidence without burning family bridges.",
+          "linkText": "Paano ko kakausapin ang kamag-anak kong nagsha-share ng fake news?",
+          "url": "https://shows.acast.com/teka-teka/episodes/66f519d8b6670e0c397f3447"
+        }
+      ],
+      "podcast": {
+        "acastUrl": "https://shows.acast.com/teka-teka/episodes/66f519d8b6670e0c397f3447",
+        "spotifyUrl": "https://open.spotify.com/episode/1ueEv10Yves8jpf6n4CHqi",
+        "preferred": "acast"
+      }
+    },
+    {
+      "id": "sichuan-zhuotong-wells",
+      "title": "A narrow route to buried salt",
+      "year": 1041,
+      "dateLabel": "1041–1053",
+      "detail": "Salt workers in Sichuan developed zhuotong wells: narrow boreholes that reached underground brine, marking a new stage in Chinese deep-drilling technology.",
+      "category": "Technology",
+      "illustration": {
+        "description": "A stylized medieval Sichuan drilling frame suspends a percussion tool over a narrow salt well, beside a wooden brine bucket.",
+        "paths": [
+          {
+            "d": "M27 150H214",
+            "fill": "none"
+          },
+          {
+            "d": "M45 143L81 30H90L57 143Z",
+            "fill": "#d8c49c"
+          },
+          {
+            "d": "M126 143L94 30H103L139 143Z",
+            "fill": "#d8c49c"
+          },
+          {
+            "d": "M69 27H116V36H69Z",
+            "fill": "#c8bba4"
+          },
+          {
+            "d": "M68 78H117V86H68ZM57 116H130V124H57Z",
+            "fill": "#c8bba4"
+          },
+          {
+            "d": "M72 76L114 116M113 76L65 116",
+            "fill": "none"
+          },
+          {
+            "d": "M101 43A9 9 0 1 1 83 43A9 9 0 1 1 101 43Z",
+            "fill": "#e8b44e"
+          },
+          {
+            "d": "M92 43V93M100 43L151 91",
+            "fill": "none"
+          },
+          {
+            "d": "M87 91H97V120L92 132L87 120Z",
+            "fill": "#a4b9b0"
+          },
+          {
+            "d": "M73 139L91 132L110 139V151H73Z",
+            "fill": "#d0d0bd"
+          },
+          {
+            "d": "M80 140A12 4 0 1 0 104 140A12 4 0 1 0 80 140Z",
+            "fill": "#7e9a7c"
+          },
+          {
+            "d": "M146 98L152 85L158 98V143H146Z",
+            "fill": "#d8c49c"
+          },
+          {
+            "d": "M140 143H164M153 99L166 105L176 99",
+            "fill": "none"
+          },
+          {
+            "d": "M172 115L176 145Q187 153 201 145L205 115Z",
+            "fill": "#d8c49c"
+          },
+          {
+            "d": "M172 115A16.5 6 0 1 0 205 115A16.5 6 0 1 0 172 115Z",
+            "fill": "#b6c6b7"
+          },
+          {
+            "d": "M177 113V103Q188 88 200 103V113M180 125L182 143M197 125L195 143M175 135H202",
+            "fill": "none"
+          }
+        ]
+      },
+      "points": 3,
+      "source": "https://zrwh.cugb.edu.cn/c/2019/06/26/583212.shtml",
+      "related": [
+        {
+          "text": "Sichuan’s zhuotong wells show how meeting an everyday need could depend on new ways to reach buried resources. That infrastructure question also runs through Saan galing ang kuryente natin? Trisha Aquino and PCIJ reporters Cherry Salazar and Elisa Lopez explain the Philippines’ turn toward imported liquefied natural gas, how terminals prepare it for power plants, and why competition from wealthier buyers can make securing supplies difficult.",
+          "linkText": "Saan galing ang kuryente natin?",
+          "url": "https://shows.acast.com/teka-teka/episodes/6475c4d817b38700113b993b"
+        }
+      ],
+      "podcast": {
+        "acastUrl": "https://shows.acast.com/teka-teka/episodes/6475c4d817b38700113b993b",
+        "spotifyUrl": "https://open.spotify.com/episode/5XyTY0JjKNXFS6FyYxXWj1",
+        "preferred": "acast"
+      }
+    },
+    {
+      "id": "pascal-paris-public-coaches-1662",
+      "title": "Five sols across Paris",
+      "year": 1662,
+      "dateLabel": "",
+      "detail": "Blaise Pascal secured royal permission for a public coach enterprise in Paris. Its five planned routes included a circular service called the “tour de Paris,” with rides priced at five sols.",
+      "category": "Transport",
+      "illustration": {
+        "description": "A seventeenth-century enclosed passenger coach with spoked wheels and a harnessed horse.",
+        "paths": [
+          {
+            "d": "M28 148H213",
+            "fill": "none"
+          },
+          {
+            "d": "M42 63Q42 52 54 49H109Q120 52 122 63L116 112H47Z",
+            "fill": "#b6c6b7"
+          },
+          {
+            "d": "M37 62Q39 48 53 44H110Q124 48 128 62Z",
+            "fill": "#d8c49c"
+          },
+          {
+            "d": "M51 68H72V88H51ZM88 68H111V88H88Z",
+            "fill": "#fbf5e5"
+          },
+          {
+            "d": "M77 66H84V111H77ZM49 96H71M89 96H113M80 91H82",
+            "fill": "none"
+          },
+          {
+            "d": "M40 112H126L131 120H36Z",
+            "fill": "#c8bba4"
+          },
+          {
+            "d": "M68 130A17 17 0 1 1 34 130A17 17 0 1 1 68 130ZM128 130A17 17 0 1 1 94 130A17 17 0 1 1 128 130Z",
+            "fill": "#d8c49c"
+          },
+          {
+            "d": "M51 114V146M35 130H67M40 119L62 141M40 141L62 119M111 114V146M95 130H127M100 119L122 141M100 141L122 119",
+            "fill": "none"
+          },
+          {
+            "d": "M122 91H139V99H121M132 99L136 115M125 116L161 109",
+            "fill": "none"
+          },
+          {
+            "d": "M151 95Q166 85 188 94L197 79L199 64L207 55L213 62L211 80L205 99L194 111L160 111L150 105Z",
+            "fill": "#c8bba4"
+          },
+          {
+            "d": "M204 59L203 48L210 55M200 64Q193 75 194 86",
+            "fill": "none"
+          },
+          {
+            "d": "M162 108L159 130L151 144H158L170 126L174 111M185 111L188 130L200 143H207L195 125L197 107",
+            "fill": "#c8bba4"
+          },
+          {
+            "d": "M153 98Q143 87 140 97Q138 107 145 114M191 91L202 99M199 72L211 77M166 91L169 110M172 92L175 110M139 91L201 77",
+            "fill": "none"
+          },
+          {
+            "d": "M132 72A6 6 0 1 1 120 72A6 6 0 1 1 132 72Z",
+            "fill": "#e7b6a2"
+          },
+          {
+            "d": "M119 68L122 62H131L135 68ZM122 80L133 80L137 94H122Z",
+            "fill": "#7e9a7c"
+          },
+          {
+            "d": "M130 83L141 87L151 83M128 98L138 105L143 113",
+            "fill": "none"
+          }
+        ]
+      },
+      "points": 3,
+      "source": "https://www.paris.fr/pages/les-bus-parisiens-cinq-siecles-d-histoire-16339",
+      "related": [
+        {
+          "text": "Pascal’s five-route coach scheme shows how organizing urban transport has a history stretching back centuries. In “Why are jeepney drivers up in arms over ‘consolidation’?”, Teka Teka examines the proposed shift from individual jeepney franchises to cooperative or corporate operations. Listen for drivers’ concerns about costs and control, alongside Roberto Galang’s explanation of why trust, management skills and willing participation matter to a cooperative’s success.",
+          "linkText": "Why are jeepney drivers up in arms over ‘consolidation’?",
+          "url": "https://shows.acast.com/teka-teka/episodes/658018a51585de001257bccf"
+        }
+      ],
+      "podcast": {
+        "acastUrl": "https://shows.acast.com/teka-teka/episodes/658018a51585de001257bccf",
+        "spotifyUrl": "https://open.spotify.com/episode/4pWBLs0tkWCeE7FbLR6wU0",
+        "preferred": "acast"
+      }
+    },
+    {
+      "id": "mata-hari-execution-1917",
+      "title": "A dancer before the firing squad",
+      "year": 1917,
+      "dateLabel": "",
+      "detail": "Dutch dancer Margaretha Zelle, known as Mata Hari, was executed by a French firing squad after a military trial convicted her of spying for Germany. Her name would become inseparable from the mythology of espionage.",
+      "category": "Espionage",
+      "illustration": {
+        "description": "An imagined dawn scene at Vincennes: Mata Hari in a broad-brimmed hat and long coat stands before a fortress wall.",
+        "paths": [
+          {
+            "d": "M165 47A21 21 0 1 0 207 47A21 21 0 1 0 165 47Z",
+            "fill": "#f1d591"
+          },
+          {
+            "d": "M116 87H213V143H116Z",
+            "fill": "#d0d0bd"
+          },
+          {
+            "d": "M143 86V39H153V47H164V39H175V47H186V39H197V86Z",
+            "fill": "#c8bba4"
+          },
+          {
+            "d": "M158 86V58Q170 45 182 58V86Z",
+            "fill": "#b6c6b7"
+          },
+          {
+            "d": "M166 61H174V75H166Z",
+            "fill": "#7e9a7c"
+          },
+          {
+            "d": "M128 143V111Q141 95 154 111V143Z",
+            "fill": "#7e9a7c"
+          },
+          {
+            "d": "M118 96H211M163 106H211M159 119H211M165 132H211M183 96V106M198 106V119M179 119V132M199 132V143",
+            "fill": "none"
+          },
+          {
+            "d": "M29 147Q69 138 111 145Q163 137 213 146",
+            "fill": "none"
+          },
+          {
+            "d": "M66 61Q62 48 72 42Q88 35 97 48L97 70L87 79L70 72Z",
+            "fill": "#c8bba4"
+          },
+          {
+            "d": "M73 49L92 49L94 64L88 75L78 74L71 64Z",
+            "fill": "#e7b6a2"
+          },
+          {
+            "d": "M65 44L69 30Q81 24 95 31L100 45Z",
+            "fill": "#7e9a7c"
+          },
+          {
+            "d": "M48 45Q77 36 111 46Q104 54 78 53Q56 53 48 45Z",
+            "fill": "#b6c6b7"
+          },
+          {
+            "d": "M68 36Q82 32 97 38M100 43Q113 27 103 20Q99 27 100 43",
+            "fill": "none"
+          },
+          {
+            "d": "M69 78L91 77L103 94L111 139Q84 149 54 139L59 99Z",
+            "fill": "#a4b9b0"
+          },
+          {
+            "d": "M69 78L81 91L73 106L64 88ZM91 77L81 91L89 107L99 91Z",
+            "fill": "#d8c49c"
+          },
+          {
+            "d": "M81 94V139M61 111L75 119M101 111L88 120M70 109H94",
+            "fill": "none"
+          },
+          {
+            "d": "M74 119Q81 113 88 120L85 126L76 126Z",
+            "fill": "#e7b6a2"
+          },
+          {
+            "d": "M65 142L64 151H79L81 143ZM87 143L88 151H103L99 141Z",
+            "fill": "#c8bba4"
+          }
+        ]
+      },
+      "points": 3,
+      "source": "https://library.georgetown.edu/special-collections/manuscripts/letters-mata-hari",
+      "related": [
+        {
+          "text": "Mata Hari’s execution was followed by generations of books and films attempting to separate her life from the spy legend. That tension between a compelling personality and careful investigation connects with What we're getting wrong about Alice Guo. Roby Alampay and Christian Esguerra discuss how attention to Guo’s identity should lead to questions about POGO regulation, trafficking, political funding and official accountability. Listen for their argument that journalists can investigate identity records without feeding racist assumptions.",
+          "linkText": "What we're getting wrong about Alice Guo",
+          "url": "https://shows.acast.com/teka-teka/episodes/668279d6cbd71a01fe0a4c4a"
+        }
+      ],
+      "podcast": {
+        "acastUrl": "https://shows.acast.com/teka-teka/episodes/668279d6cbd71a01fe0a4c4a",
+        "spotifyUrl": "https://open.spotify.com/episode/4yU574zPqP73U7oVTQ1UeB",
+        "preferred": "acast"
+      }
+    }
+  ]
+}

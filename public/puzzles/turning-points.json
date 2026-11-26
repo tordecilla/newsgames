@@ -1,0 +1,356 @@
+{
+  "id": "turning-points",
+  "number": 1,
+  "title": "Small steps. Giant leaps.",
+  "date": "2026-11-26",
+  "description": "A few bright ideas that changed the world. Can you put them in their place?",
+  "author": "In Time editors",
+  "anchor": {
+    "id": "moon",
+    "year": 1969,
+    "title": "A human sets foot on the Moon.",
+    "detail": "Neil Armstrong steps onto the lunar surface during the Apollo 11 mission.",
+    "category": "Exploration",
+    "art": "moon",
+    "source": "https://www.nasa.gov/mission/apollo-11/",
+    "related": [
+      {
+        "text": "The Moon rocks brought home by Apollo are still yielding discoveries. NASA explains how a new analysis of Apollo samples is helping scientists reconstruct the Moon's early history.",
+        "linkText": "new analysis of Apollo samples",
+        "url": "https://science.nasa.gov/science-research/planetary-science/astrobiology/nasas-apollo-samples-yield-new-information-about-the-moon/"
+      }
+    ],
+    "illustration": {
+      "description": "A boot print and planted flag on the lunar surface",
+      "paths": [
+        {
+          "d": "M35 141Q115 124 208 141L208 150H35Z",
+          "fill": "#d0d0bd"
+        },
+        {
+          "d": "M92 54Q109 46 120 60L132 110Q133 125 116 131L90 126Q78 121 83 106L94 76Z",
+          "fill": "#b6c6b7"
+        },
+        {
+          "d": "M92 99L124 109M88 110L128 119M91 120L116 127M95 79L115 84",
+          "fill": "none"
+        },
+        {
+          "d": "M163 137V34L199 43L163 58Z",
+          "fill": "#e8b44e"
+        }
+      ]
+    }
+  },
+  "events": [
+    {
+      "id": "flight",
+      "year": 1903,
+      "title": "The Wright brothers take flight.",
+      "detail": "At Kitty Hawk, Orville Wright pilots a powered airplane for 12 seconds.",
+      "category": "Invention",
+      "art": "plane",
+      "source": "https://www.nps.gov/wrbr/learn/historyculture/thefirstflight.htm",
+      "points": 3,
+      "related": [
+        {
+          "text": "Before their powered flight, the Wright brothers spent years learning how to steer and balance a glider. Their experiments with wing-warping show how they solved the problem of control.",
+          "linkText": "experiments with wing-warping",
+          "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/unpowered-aircraft/"
+        }
+      ],
+      "illustration": {
+        "description": "The Wright Flyer with its two stacked wings and propellers",
+        "paths": [
+          {
+            "d": "M29 62L173 48L208 64L65 80Z",
+            "fill": "#f1d591"
+          },
+          {
+            "d": "M28 104L174 89L209 105L66 122Z",
+            "fill": "#e8b44e"
+          },
+          {
+            "d": "M48 64V105M78 61V99M145 54V93M183 59V99M66 80V122M191 66V107",
+            "fill": "none"
+          },
+          {
+            "d": "M90 102L162 83L179 124H93ZM105 124V140H168M118 90V123M155 81V114",
+            "fill": "none"
+          },
+          {
+            "d": "M151 75V101M142 88H162M179 75V101M170 88H189",
+            "fill": "none"
+          }
+        ]
+      }
+    },
+    {
+      "id": "print",
+      "year": 1450,
+      "dateLabel": "c. 1450",
+      "title": "Gutenberg develops his printing press.",
+      "detail": "In Mainz, Johannes Gutenberg develops a system of printing with movable metal type, transforming the spread of ideas.",
+      "category": "Ideas",
+      "art": "print",
+      "source": "https://www.mainz.de/medien/internet/downloads/MainzStadtplan_Englisch2014.pdf",
+      "points": 3,
+      "related": [
+        {
+          "text": "A few years after Gutenberg developed his press, he produced a Bible whose pages demonstrate the precision of movable type. Explore a surviving Gutenberg Bible in the Library of Congress collection.",
+          "linkText": "a surviving Gutenberg Bible",
+          "url": "https://www.loc.gov/exhibits/bibles/the-gutenberg-bible.html"
+        }
+      ],
+      "illustration": {
+        "description": "A wooden printing press with a screw and fresh printed sheet",
+        "paths": [
+          {
+            "d": "M57 30H75V144H57ZM164 30H182V144H164ZM52 30H187V44H52Z",
+            "fill": "#c8bba4"
+          },
+          {
+            "d": "M89 100H155V132H89Z",
+            "fill": "#fbf5e5"
+          },
+          {
+            "d": "M82 83H158V98H82ZM47 132H193V144H47Z",
+            "fill": "#d8c49c"
+          },
+          {
+            "d": "M120 44V83M110 51L130 57L110 65L130 72M97 68H146M101 110H145M101 119H135M49 149H191",
+            "fill": "none"
+          }
+        ]
+      }
+    },
+    {
+      "id": "web",
+      "year": 1991,
+      "title": "The first website goes public.",
+      "detail": "Tim Berners-Lee shares the World Wide Web beyond CERN. The first site explains the project itself.",
+      "category": "Technology",
+      "art": "web",
+      "source": "https://home.cern/science/computing/birth-web/short-history-web",
+      "points": 3,
+      "related": [
+        {
+          "text": "Publishing the first website was only part of the story. In 1993, CERN released the Web's software into the public domain, allowing anyone to use and improve it without paying royalties.",
+          "linkText": "released the Web's software into the public domain",
+          "url": "https://home.cern/world-wide-web-35/"
+        }
+      ],
+      "illustration": {
+        "description": "A globe linked to three browser windows",
+        "paths": [
+          {
+            "d": "M155 88A35 35 0 1 1 85 88A35 35 0 1 1 155 88Z",
+            "fill": "#b6c6b7"
+          },
+          {
+            "d": "M85 88H155M120 53C101 68 101 108 120 123C139 108 139 68 120 53M91 70Q120 82 149 70M91 106Q120 94 149 106",
+            "fill": "none"
+          },
+          {
+            "d": "M28 29H83V62H28ZM163 30H218V63H163ZM156 130H211V157H156Z",
+            "fill": "#fbf5e5"
+          },
+          {
+            "d": "M28 39H83M163 40H218M156 139H211M42 49H66M177 50H200M168 148H195M83 58L94 66M163 61L148 72M156 132L143 116",
+            "fill": "none"
+          }
+        ]
+      }
+    },
+    {
+      "id": "olympics",
+      "year": 1896,
+      "title": "The modern Olympic Games begin.",
+      "detail": "Athletes gather in Athens for the first international Olympic Games of the modern era.",
+      "category": "Culture",
+      "art": "torch",
+      "source": "https://olympics.com/en/olympic-games/athens-1896",
+      "points": 3,
+      "related": [
+        {
+          "text": "The first modern Games excluded women. Four years later, the first women Olympians competed in Paris, beginning a much longer struggle for equal participation.",
+          "linkText": "first women Olympians",
+          "url": "https://www.olympics.com/ioc/news/the-first-women-olympians"
+        }
+      ],
+      "illustration": {
+        "description": "A classical stadium framed by laurel branches",
+        "paths": [
+          {
+            "d": "M65 68L120 34L175 68Z",
+            "fill": "#e8b44e"
+          },
+          {
+            "d": "M62 70H178V81H62ZM59 126H181V139H59Z",
+            "fill": "#d8c49c"
+          },
+          {
+            "d": "M77 82V126M94 82V126M112 82V126M130 82V126M148 82V126M165 82V126",
+            "fill": "none"
+          },
+          {
+            "d": "M49 139Q20 102 45 60M37 111L24 97M36 95L24 80M39 79L31 63M191 139Q220 102 195 60M203 111L216 97M204 95L216 80M201 79L209 63",
+            "fill": "none"
+          }
+        ]
+      }
+    },
+    {
+      "id": "penicillin",
+      "year": 1928,
+      "title": "A chance discovery changes medicine.",
+      "detail": "Alexander Fleming notices that a mold is killing bacteria in a laboratory dish. The discovery leads to penicillin.",
+      "category": "Science",
+      "art": "science",
+      "source": "https://www.nobelprize.org/prizes/medicine/1945/fleming/facts/",
+      "points": 4,
+      "related": [
+        {
+          "text": "Penicillin helped transform the treatment of bacterial infections. Today, antibiotic resistance threatens the effectiveness of these medicines; the World Health Organization explains how resistance develops and why it matters.",
+          "linkText": "antibiotic resistance",
+          "url": "https://www.who.int/news-room/fact-sheets/detail/antimicrobial-resistance"
+        }
+      ],
+      "illustration": {
+        "description": "An open petri dish showing a mold colony and inhibition zone",
+        "paths": [
+          {
+            "d": "M177 98A57 36 0 1 1 63 98A57 36 0 1 1 177 98Z",
+            "fill": "#b8cab7"
+          },
+          {
+            "d": "M63 98V111C63 158 177 158 177 111V98M69 111Q120 150 171 111",
+            "fill": "none"
+          },
+          {
+            "d": "M142 98A22 15 0 1 1 98 98A22 15 0 1 1 142 98Z",
+            "fill": "#fbf5e5"
+          },
+          {
+            "d": "M113 91L124 88L132 96L126 105L114 107L107 99Z",
+            "fill": "#7e9a7c"
+          },
+          {
+            "d": "M81 91L85 94M93 116L99 118M144 115L150 113M155 88L159 92M87 39Q138 21 185 58L175 69Q130 36 86 52Z",
+            "fill": "#d0d0bd"
+          }
+        ]
+      }
+    },
+    {
+      "id": "wall",
+      "year": 1989,
+      "title": "The Berlin Wall opens.",
+      "detail": "Crowds cross the border between East and West Berlin after an unexpected announcement opens the checkpoints.",
+      "category": "World affairs",
+      "art": "wall",
+      "source": "https://www.berlin.de/en/history/8482274-8619314-opening-and-fall-of-the-berlin-wall.en.html",
+      "points": 4,
+      "related": [
+        {
+          "text": "The border that divided Germany also left an unexpected environmental legacy. The Green Belt along the former Iron Curtain connects the history of division with the protection of natural habitats.",
+          "linkText": "Green Belt along the former Iron Curtain",
+          "url": "https://www.bfn.de/en/unesco-natural-world-heritage"
+        }
+      ],
+      "illustration": {
+        "description": "A breached brick wall with separated fragments",
+        "paths": [
+          {
+            "d": "M39 54H96L103 74L91 91L102 109L95 140H39ZM146 54H201V140H142L136 115L148 98L136 78Z",
+            "fill": "#c8bba4"
+          },
+          {
+            "d": "M39 80H96M39 108H99M144 80H201M142 108H201M64 54V80M76 80V108M62 108V140M171 54V80M183 80V108M166 108V140",
+            "fill": "none"
+          },
+          {
+            "d": "M110 128L125 120L132 136L116 143ZM109 153L121 146L136 154Z",
+            "fill": "#d8c49c"
+          },
+          {
+            "d": "M120 75L124 47M109 67L102 48M134 71L146 50M30 143H100M142 143H211",
+            "fill": "none"
+          }
+        ]
+      }
+    },
+    {
+      "id": "sputnik",
+      "year": 1957,
+      "title": "A small satellite starts the space age.",
+      "detail": "The Soviet Union launches Sputnik 1, the first artificial satellite to orbit Earth.",
+      "category": "Exploration",
+      "art": "satellite",
+      "source": "https://www.nasa.gov/history/sputnik/",
+      "points": 4,
+      "related": [
+        {
+          "text": "Sputnik opened the satellite age. Decades of launches have also left Earth surrounded by space debris; ESA's Space Environment Report examines the growing challenge of keeping those orbits usable.",
+          "linkText": "ESA's Space Environment Report",
+          "url": "https://www.esa.int/cs/articles/esa-space-environment-report-2026"
+        }
+      ],
+      "illustration": {
+        "description": "Sputnik with its four long antennae and orbital arc",
+        "paths": [
+          {
+            "d": "M150 72A31 31 0 1 1 88 72A31 31 0 1 1 150 72Z",
+            "fill": "#d0d0bd"
+          },
+          {
+            "d": "M97 87L52 148M111 102L100 158M135 98L166 152M147 82L205 126",
+            "fill": "none"
+          },
+          {
+            "d": "M99 62Q109 47 126 49M36 101C25 34 166 13 205 73M39 115Q60 149 84 145",
+            "fill": "none"
+          }
+        ]
+      }
+    },
+    {
+      "id": "apollo13",
+      "year": 1970,
+      "title": "Apollo 13 makes it home.",
+      "detail": "After an oxygen tank explosion ends their Moon landing attempt, three astronauts return safely to Earth.",
+      "category": "Exploration",
+      "art": "moon",
+      "source": "https://www.nasa.gov/mission/apollo-13/",
+      "points": 4,
+      "related": [
+        {
+          "text": "The astronauts survived by using the lunar module as a lifeboat and adapting equipment that was never designed for the emergency. NASA's account of the rescue explains the engineering behind their return.",
+          "linkText": "NASA's account of the rescue",
+          "url": "https://www.nasa.gov/missions/apollo/the-hard-won-triumph-of-the-apollo-13-mission-45-years-later/"
+        }
+      ],
+      "illustration": {
+        "description": "A returning space capsule suspended under three parachutes",
+        "paths": [
+          {
+            "d": "M26 61C26 19 84 19 84 61Q55 48 26 61ZM91 51C91 9 149 9 149 51Q120 38 91 51ZM156 61C156 19 214 19 214 61Q185 48 156 61Z",
+            "fill": "#e7b6a2"
+          },
+          {
+            "d": "M26 61L103 121M84 61L115 121M91 51L114 121M149 51L126 121M156 61L127 121M214 61L137 121",
+            "fill": "none"
+          },
+          {
+            "d": "M108 119H133L146 144Q120 158 94 144Z",
+            "fill": "#d0d0bd"
+          },
+          {
+            "d": "M112 128H128V137H112ZM59 162Q78 154 97 162Q116 170 135 162Q154 154 173 162",
+            "fill": "none"
+          }
+        ]
+      }
+    }
+  ]
+}

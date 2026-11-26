@@ -1,0 +1,647 @@
+{
+  "id": "quiz-958ce1fe-91c8-4960-9ae3-5376ca035acd-531517a3623292c7",
+  "number": 4,
+  "title": "November 23, 2026",
+  "date": "2026-11-23",
+  "anchor": {
+    "id": "bertha-von-suttner-peace-prize-1905",
+    "title": "A Nobel first",
+    "year": 1905,
+    "dateLabel": "",
+    "detail": "Bertha von Suttner becomes the Nobel Peace Prize’s first female laureate.",
+    "category": "Peace and equality",
+    "illustration": {
+      "description": "A stylized portrait of Bertha von Suttner with swept-up hair and a high lace collar, beside an enlarged gold prize medal; a symbolic composition rather than an award ceremony.",
+      "paths": [
+        {
+          "d": "M39 70 Q28 60 35 45 Q31 32 46 28 Q48 17 63 22 Q77 15 86 28 Q101 29 98 44 Q106 57 94 70 L85 82 L47 81 Z",
+          "fill": "#c8bba4"
+        },
+        {
+          "d": "M45 46 Q64 51 86 43 L88 65 Q87 87 68 92 Q49 89 46 70 Z M59 89 L59 104 L77 104 L77 88",
+          "fill": "#e7b6a2"
+        },
+        {
+          "d": "M34 108 L55 99 L68 110 L81 99 L103 109 Q117 128 116 153 L22 153 Q23 128 34 108 Z",
+          "fill": "#a4b9b0"
+        },
+        {
+          "d": "M55 97 L68 105 L80 97 L86 112 L75 128 L61 128 L49 112 Z",
+          "fill": "#fbf5e5"
+        },
+        {
+          "d": "M58 108 L63 117 M67 109 L68 121 M77 108 L73 117 M40 121 L46 146 M96 121 L91 146 M56 63 L61 63 M75 63 L80 63 M65 78 Q69 81 74 77",
+          "fill": "none"
+        },
+        {
+          "d": "M125 94 A43 43 0 1 0 211 94 A43 43 0 1 0 125 94 Z",
+          "fill": "#e8b44e"
+        },
+        {
+          "d": "M132 94 A36 36 0 1 0 204 94 A36 36 0 1 0 132 94 Z",
+          "fill": "#f1d591"
+        },
+        {
+          "d": "M159 70 Q177 64 182 78 L182 88 L188 94 L181 97 L180 107 L171 113 L170 119 L148 119 L155 108 L153 96 Q145 91 149 81 Q150 73 159 70 Z",
+          "fill": "#d8c49c"
+        },
+        {
+          "d": "M155 78 Q166 73 178 78 M175 87 L179 87 M158 101 Q162 112 173 110 M139 143 L197 143 M30 158 L111 158",
+          "fill": "none"
+        }
+      ]
+    },
+    "points": 3,
+    "source": "https://www.theguardian.com/news/2013/sep/30/looking-back-female-firsts",
+    "related": [
+      {
+        "text": "What can international recognition accomplish for women challenging entrenched power? Teka Teka’s introduction to jailed Iranian activist and 2023 Nobel Peace Laureate Narges Mohammadi explores that question through her activism and the reactions to her Nobel recognition. Listen to Mohammadi challenge men to reject discriminatory rules even when they benefit from them, and hear why fellow activists saw the award as encouragement for the wider Woman, Life, Freedom movement.",
+        "linkText": " jailed Iranian activist and 2023 Nobel Peace Laureate Narges Mohammadi",
+        "url": "https://shows.acast.com/teka-teka/episodes/652d13231de46600129776bb"
+      }
+    ],
+    "podcast": {
+      "acastUrl": "https://shows.acast.com/teka-teka/episodes/652d13231de46600129776bb",
+      "spotifyUrl": "https://open.spotify.com/episode/3S2hrrZwiVbdXkywLGEKNW",
+      "preferred": "acast"
+    }
+  },
+  "events": [
+    {
+      "id": "la-solidaridad-first-issue-1889",
+      "title": "La Solidaridad takes to print",
+      "year": 1889,
+      "dateLabel": "",
+      "detail": "La Solidaridad began publication on February 15, becoming the Propaganda Movement’s principal newspaper. Its Spanish-language essays exposed abuses and demanded freedom, education and equality for Filipinos.",
+      "category": "Press and reform",
+      "illustration": {
+        "description": "An open reformist newspaper with twin columns beside a dip pen, inkwell and a small bundle of freshly printed copies.",
+        "paths": [
+          {
+            "d": "M34 122 L155 129 L181 145 L57 139 Z",
+            "fill": "#d8c49c"
+          },
+          {
+            "d": "M35 128 L57 145 L181 151 L181 145 L57 139 L34 122 Z",
+            "fill": "#c8bba4"
+          },
+          {
+            "d": "M29 39 Q70 27 113 40 Q150 25 190 36 L179 128 Q143 118 108 134 Q69 119 31 129 Z",
+            "fill": "#fbf5e5"
+          },
+          {
+            "d": "M113 40 L108 134 M36 54 Q72 43 105 53 M121 51 Q150 41 182 48",
+            "fill": "none"
+          },
+          {
+            "d": "M43 61 L101 59 L100 69 L43 72 Z",
+            "fill": "#7e9a7c"
+          },
+          {
+            "d": "M122 59 L176 54 L175 64 L121 69 Z",
+            "fill": "#b6c6b7"
+          },
+          {
+            "d": "M43 80 L66 78 L65 99 L43 101 Z",
+            "fill": "#d8c49c"
+          },
+          {
+            "d": "M74 79 L99 77 M73 86 L98 84 M73 93 L98 91 M43 109 L65 107 M43 116 L65 114 M73 101 L97 99 M73 108 L97 106 M73 115 L96 113",
+            "fill": "none"
+          },
+          {
+            "d": "M121 78 L143 74 M120 86 L142 82 M119 94 L141 90 M118 102 L140 98 M117 110 L139 106 M151 73 L174 70 M150 81 L173 78 M149 89 L172 86 M148 97 L171 94 M147 105 L170 102",
+            "fill": "none"
+          },
+          {
+            "d": "M194 124 L212 124 L217 133 L216 150 L190 150 L189 133 Z",
+            "fill": "#a4b9b0"
+          },
+          {
+            "d": "M194 124 L194 118 L212 118 L212 124 Z M197 118 L209 118 L209 123 L197 123 Z",
+            "fill": "#c8bba4"
+          },
+          {
+            "d": "M202 119 L197 109 L204 99 L207 111 Z",
+            "fill": "#f1d591"
+          },
+          {
+            "d": "M204 99 L212 58 Q214 53 218 55 Q221 57 219 62 L207 111 Z",
+            "fill": "#d8c49c"
+          },
+          {
+            "d": "M202 119 L203 109 M35 155 L179 155 M189 155 L219 155",
+            "fill": "none"
+          }
+        ]
+      },
+      "points": 3,
+      "source": "https://nlpdl.nlp.gov.ph/CC01/monographs/1994/NLP00VM052mcd/v4/v40.pdf",
+      "related": [
+        {
+          "text": "La Solidaridad used essays exposing abuses to press for Filipino rights under Spanish rule. That effort offers a historical connection to journalism that makes neglected grievances public. In this Teka Teka episode, Avon Ang explains why community journalists immerse themselves in communities, report on land and livelihood disputes, and help residents tell their own stories. She also discusses how attacks on reporters can silence the communities they cover.",
+          "linkText": "this Teka Teka episode",
+          "url": "https://shows.acast.com/teka-teka/episodes/6a0d6a984c1aeb32e752ab0e"
+        }
+      ],
+      "podcast": {
+        "acastUrl": "https://shows.acast.com/teka-teka/episodes/6a0d6a984c1aeb32e752ab0e",
+        "spotifyUrl": "https://open.spotify.com/episode/102uf6mOJqohpeFmdx5jhL",
+        "preferred": "acast"
+      }
+    },
+    {
+      "id": "magna-carta-sealed-1215",
+      "title": "A charter against royal power",
+      "year": 1215,
+      "dateLabel": "",
+      "detail": "Under pressure from rebellious barons, King John sealed Magna Carta at Runnymede. The charter promised that free men could not be imprisoned except through lawful judgment or the law of the land.",
+      "category": "Rights and governance",
+      "illustration": {
+        "description": "A medieval charter with a large pendant wax seal bearing a stylized enthroned king, beside its seal matrix.",
+        "paths": [
+          {
+            "d": "M34 26 L151 26 Q158 29 156 39 L150 110 L39 110 L43 39 Q34 42 30 36 Q27 30 34 26 Z",
+            "fill": "#fbf5e5"
+          },
+          {
+            "d": "M34 26 Q45 27 43 39 M40 99 L151 99 L150 110 L39 110 Z",
+            "fill": "#d8c49c"
+          },
+          {
+            "d": "M55 43 L135 43 M54 53 L141 53 M53 63 L136 63 M52 73 L140 73 M51 83 L122 83",
+            "fill": "none"
+          },
+          {
+            "d": "M89 104 L96 104 L103 129 L96 132 Z M109 104 L116 104 L109 132 L102 129 Z",
+            "fill": "#b6c6b7"
+          },
+          {
+            "d": "M77 136 A26 24 0 1 0 129 136 A26 24 0 1 0 77 136 Z",
+            "fill": "#e8b44e"
+          },
+          {
+            "d": "M84 136 A19 18 0 1 0 122 136 A19 18 0 1 0 84 136 Z",
+            "fill": "#f1d591"
+          },
+          {
+            "d": "M98 125 L97 120 L101 122 L104 118 L107 122 L111 120 L110 125 Z",
+            "fill": "#d8c49c"
+          },
+          {
+            "d": "M100 129 A4 4 0 1 0 108 129 A4 4 0 1 0 100 129 Z M99 134 L109 134 L114 147 L94 147 Z",
+            "fill": "#d8c49c"
+          },
+          {
+            "d": "M92 134 L92 148 L116 148 L116 134 M98 138 L91 136 M110 138 L117 136 M89 129 L89 145 M118 128 L118 145",
+            "fill": "none"
+          },
+          {
+            "d": "M171 118 L202 118 L209 139 Q190 151 165 139 Z",
+            "fill": "#c8bba4"
+          },
+          {
+            "d": "M165 139 Q188 150 209 139 L209 147 Q188 158 165 147 Z",
+            "fill": "#a4b9b0"
+          },
+          {
+            "d": "M181 118 L181 91 Q174 87 176 80 Q179 72 187 72 Q197 72 199 80 Q201 87 194 91 L194 118 Z",
+            "fill": "#d8c49c"
+          },
+          {
+            "d": "M180 82 Q186 78 195 82 M174 130 Q188 135 201 130 M28 157 L68 157 M147 159 L217 159",
+            "fill": "none"
+          }
+        ]
+      },
+      "points": 3,
+      "source": "https://www.archives.gov/exhibits/featured-documents/magna-carta",
+      "related": [
+        {
+          "text": "Magna Carta’s promise concerning imprisonment applied to free men within a deeply unequal society. It nevertheless offers an earlier lens on the question of restraints on state power. In this Memory Project episode, a reader voices an affidavit describing an arrest in Cagayan de Oro, torture and confinement without contact with family or lawyers. Listen to the testimony to hear how the experience of detention is preserved in a survivor’s account.",
+          "linkText": "Listen to the testimony",
+          "url": "https://shows.acast.com/teka-teka/episodes/63966702-cd8f-4121-8f17-af1201259a81"
+        }
+      ],
+      "podcast": {
+        "acastUrl": "https://shows.acast.com/teka-teka/episodes/63966702-cd8f-4121-8f17-af1201259a81",
+        "spotifyUrl": "https://open.spotify.com/episode/6122Acx7vJLBwlflhS6O51",
+        "preferred": "acast"
+      }
+    },
+    {
+      "id": "siamese-embassy-versailles-1686",
+      "title": "Siam’s envoys at Versailles",
+      "year": 1686,
+      "dateLabel": "",
+      "detail": "On 1 September, envoys from Siam, including Kosa Pan, were received by Louis XIV at Versailles, bringing Southeast Asian diplomacy into the French royal court.",
+      "category": "Diplomacy",
+      "illustration": {
+        "description": "Three Siamese envoys in pointed ceremonial hats and long tunics stand before the tall arched mirrors of Versailles.",
+        "paths": [
+          {
+            "d": "M28 135 L28 49 A23 23 0 0 1 74 49 L74 135 Z",
+            "fill": "#d8c49c"
+          },
+          {
+            "d": "M35 128 L35 50 A16 16 0 0 1 67 50 L67 128 Z M98 128 L98 50 A16 16 0 0 1 130 50 L130 128 Z M161 128 L161 50 A16 16 0 0 1 193 50 L193 128 Z",
+            "fill": "#b8cab7"
+          },
+          {
+            "d": "M91 135 L91 49 A23 23 0 0 1 137 49 L137 135 Z M154 135 L154 49 A23 23 0 0 1 200 49 L200 135 Z",
+            "fill": "#d8c49c"
+          },
+          {
+            "d": "M98 128 L98 50 A16 16 0 0 1 130 50 L130 128 Z M161 128 L161 50 A16 16 0 0 1 193 50 L193 128 Z",
+            "fill": "#b8cab7"
+          },
+          {
+            "d": "M42 65 L59 48 M42 80 L60 62 M105 65 L122 48 M168 65 L185 48",
+            "fill": "none"
+          },
+          {
+            "d": "M24 143 L214 143 L220 157 L20 157 Z",
+            "fill": "#c8bba4"
+          },
+          {
+            "d": "M44 90 A10 12 0 1 0 64 90 A10 12 0 1 0 44 90 Z M107 83 A11 13 0 1 0 129 83 A11 13 0 1 0 107 83 Z M171 90 A10 12 0 1 0 191 90 A10 12 0 1 0 171 90 Z",
+            "fill": "#e7b6a2"
+          },
+          {
+            "d": "M42 80 L48 69 L53 48 L57 69 L65 80 Z M105 72 L112 59 L117 35 L122 59 L131 72 Z M169 80 L175 69 L180 48 L185 69 L193 80 Z",
+            "fill": "#fbf5e5"
+          },
+          {
+            "d": "M43 79 L65 79 L65 84 L43 84 Z M106 71 L131 71 L131 77 L106 77 Z M170 79 L193 79 L193 84 L170 84 Z",
+            "fill": "#f1d591"
+          },
+          {
+            "d": "M44 104 Q54 99 64 104 L72 137 L37 137 Z M107 99 Q118 94 129 99 L140 139 L97 139 Z M171 104 Q181 99 191 104 L200 137 L164 137 Z",
+            "fill": "#fbf5e5"
+          },
+          {
+            "d": "M44 104 L59 135 L66 135 L51 102 Z M108 99 L126 138 L134 138 L116 97 Z M171 104 L186 135 L193 135 L178 102 Z",
+            "fill": "#e8b44e"
+          },
+          {
+            "d": "M39 130 L70 130 L72 137 L37 137 Z M99 131 L138 131 L140 139 L97 139 Z M166 130 L198 130 L200 137 L164 137 Z",
+            "fill": "#b6c6b7"
+          },
+          {
+            "d": "M42 137 L51 137 L50 149 L40 149 Z M57 137 L66 137 L69 149 L58 149 Z M103 139 L114 139 L112 152 L101 152 Z M122 139 L134 139 L137 152 L125 152 Z M169 137 L178 137 L177 149 L167 149 Z M184 137 L194 137 L197 149 L186 149 Z",
+            "fill": "#d8c49c"
+          },
+          {
+            "d": "M43 111 L51 120 L57 115 M66 111 L59 120 L53 115 M106 107 L115 118 L122 112 M131 107 L123 118 L116 112 M171 111 L179 120 L185 115 M194 111 L187 120 L181 115",
+            "fill": "none"
+          },
+          {
+            "d": "M31 156 L208 156 M79 144 L85 155 M150 144 L155 155",
+            "fill": "none"
+          }
+        ]
+      },
+      "points": 3,
+      "source": "https://pop.culture.gouv.fr/notice/joconde/50350206526",
+      "related": [
+        {
+          "text": "Kosa Pan’s reception at Versailles offers an earlier scene of Southeast Asian diplomacy reaching beyond the region. In this Teka Teka conversation, Roby Alampay and Joseph Chinyong Liow examine how trade, security, soft power and diplomatic signals reveal ASEAN countries’ changing relationships with China and the United States. Listen for Liow’s argument that a shared interest in avoiding domination by an external power connects the region’s otherwise diverse states.",
+          "linkText": "this Teka Teka conversation",
+          "url": "https://shows.acast.com/teka-teka/episodes/68809474e0a86cc3ab377d4f"
+        }
+      ],
+      "podcast": {
+        "acastUrl": "https://shows.acast.com/teka-teka/episodes/68809474e0a86cc3ab377d4f",
+        "spotifyUrl": "https://open.spotify.com/episode/7fWWcy7CZDOpjbGezPshLM",
+        "preferred": "acast"
+      }
+    },
+    {
+      "id": "ashoka-reports-at-any-hour",
+      "title": "An emperor available to listen",
+      "year": -257,
+      "dateLabel": "c. 257 BCE",
+      "detail": "In a rock edict, the Mauryan emperor Ashoka instructed officials to report the people’s business at any hour—even while he was dining or in his private quarters.",
+      "category": "Governance",
+      "illustration": {
+        "description": "An irregular inscribed boulder beside a messenger approaching a seated Mauryan ruler; carved grooves suggest the rock edict without reproducing writing.",
+        "paths": [
+          {
+            "d": "M25 148 L30 72 Q34 51 54 43 L83 39 Q103 44 111 66 L116 148 Z",
+            "fill": "#c8bba4"
+          },
+          {
+            "d": "M41 66 Q63 60 94 65 M40 79 L96 78 M39 91 Q63 86 99 91 M38 104 L98 103 M38 117 Q65 113 102 118 M39 131 L96 130",
+            "fill": "none"
+          },
+          {
+            "d": "M151 143 L151 109 L193 109 L193 143 M146 144 L200 144 L200 151 L146 151 Z",
+            "fill": "#d8c49c"
+          },
+          {
+            "d": "M163 62 A11 11 0 1 0 185 62 A11 11 0 1 0 163 62 Z",
+            "fill": "#e7b6a2"
+          },
+          {
+            "d": "M162 51 Q172 39 186 51 L185 56 L162 56 Z",
+            "fill": "#f1d591"
+          },
+          {
+            "d": "M164 77 Q176 72 185 80 L190 109 L174 116 L156 109 Z",
+            "fill": "#b6c6b7"
+          },
+          {
+            "d": "M164 83 L150 94 L137 87 L133 93 L150 104 L171 93 M176 114 L178 136 L189 140 L191 134 L185 130 L185 110",
+            "fill": "#e7b6a2"
+          },
+          {
+            "d": "M119 87 A9 9 0 1 0 137 87 A9 9 0 1 0 119 87 Z",
+            "fill": "#e7b6a2"
+          },
+          {
+            "d": "M120 98 L134 98 L140 126 L115 126 Z",
+            "fill": "#fbf5e5"
+          },
+          {
+            "d": "M131 101 L140 108 L148 105 M120 126 L118 145 L125 145 L128 130 L133 145 L140 145 L135 126",
+            "fill": "#e7b6a2"
+          },
+          {
+            "d": "M22 153 Q71 149 112 153 M145 155 L207 155",
+            "fill": "none"
+          }
+        ]
+      },
+      "points": 3,
+      "source": "https://sourcebooks.fordham.edu/india/ashoka-edicts.asp",
+      "related": [
+        {
+          "text": "Ashoka’s edict presents listening as a ruler’s continuing responsibility: reports on the people’s business should reach him wherever he is. That offers a historical parallel to Oya Arriola’s argument in “Want social change? Be humble and listen.” Listen for her practical discussion of taking unfavorable surveys seriously, understanding an audience’s concerns, and recognizing when campaign supporters are hearing only their own echo.",
+          "linkText": "Want social change? Be humble and listen.",
+          "url": "https://shows.acast.com/teka-teka/episodes/65c349d65ec3d10016df35e0"
+        }
+      ],
+      "podcast": {
+        "acastUrl": "https://shows.acast.com/teka-teka/episodes/65c349d65ec3d10016df35e0",
+        "spotifyUrl": "https://open.spotify.com/episode/0CMb0epfyLCXRF6UdCIB1L",
+        "preferred": "acast"
+      }
+    },
+    {
+      "id": "revere-propaganda-1770",
+      "title": "Revere’s propaganda print",
+      "year": 1770,
+      "dateLabel": "",
+      "detail": "Paul Revere creates a hand-colored engraving of the Boston Massacre. Showing British soldiers firing on a seemingly defenseless crowd, while omitting the preceding attacks with rocks and snowballs, the print serves the Patriot cause.",
+      "category": "Propaganda and public opinion",
+      "illustration": {
+        "description": "A copper engraving plate bearing schematic soldiers and muskets rests beside an engraver’s burin, evoking the production of Revere’s political print.",
+        "paths": [
+          {
+            "d": "M28 43 L159 43 L159 137 L28 137 Z",
+            "fill": "#d8c49c"
+          },
+          {
+            "d": "M28 137 L159 137 L165 144 L34 144 L28 137 M159 43 L165 50 L165 144 L159 137 Z",
+            "fill": "#c8bba4"
+          },
+          {
+            "d": "M38 54 L149 54 L149 125 L38 125 Z",
+            "fill": "#f1d591"
+          },
+          {
+            "d": "M106 79 A5 5 0 1 0 116 79 A5 5 0 1 0 106 79 Z M122 79 A5 5 0 1 0 132 79 A5 5 0 1 0 122 79 Z M138 79 A5 5 0 1 0 148 79 A5 5 0 1 0 138 79 Z M48 91 A5 5 0 1 0 58 91 A5 5 0 1 0 48 91 Z M66 87 A5 5 0 1 0 76 87 A5 5 0 1 0 66 87 Z",
+            "fill": "#fbf5e5"
+          },
+          {
+            "d": "M104 86 L116 86 L119 105 L102 105 Z M120 86 L132 86 L135 105 L118 105 Z M136 86 L147 86 L148 105 L134 105 Z M47 98 L59 98 L62 116 L44 116 Z M65 94 L77 94 L81 115 L63 115 Z",
+            "fill": "#b6c6b7"
+          },
+          {
+            "d": "M103 74 L109 68 L113 71 L119 74 Z M119 74 L125 68 L129 71 L135 74 Z M135 74 L141 68 L145 71 L149 74 Z M105 105 L103 118 M114 105 L117 118 M121 105 L119 118 M130 105 L133 118 M137 105 L135 118 M145 105 L148 118 M50 116 L48 121 M57 116 L60 121 M68 115 L66 121 M76 115 L79 121",
+            "fill": "none"
+          },
+          {
+            "d": "M109 91 L83 84 M125 94 L96 86 M141 97 L110 88 M106 92 L100 97 M122 95 L116 100 M138 98 L132 103 M48 102 L42 94 M72 99 L83 94 M42 61 L74 61 M83 61 L142 61",
+            "fill": "none"
+          },
+          {
+            "d": "M181 67 Q173 54 180 43 Q188 33 201 39 Q214 47 208 59 Q204 68 196 73 Z",
+            "fill": "#a4b9b0"
+          },
+          {
+            "d": "M183 66 L195 72 L180 116 L172 128 L174 112 Z M172 128 L176 119 L180 116 Z",
+            "fill": "#c8bba4"
+          },
+          {
+            "d": "M184 47 Q192 42 201 48 M33 152 L160 152 M174 140 L210 140 M174 148 L203 148",
+            "fill": "none"
+          }
+        ]
+      },
+      "points": 3,
+      "source": "https://www.nga.gov/stories/articles/paul-revere-artist-american-revolution",
+      "related": [
+        {
+          "text": "Revere’s engraving shows how an image can shape political understanding through what it includes and leaves out. In Unmasking Influence Operations in the Philippines, Jonathan Ong and Leni Robredo examine contemporary campaigns to shape public opinion. Listen for their proposals to expose the powerful organizers behind manipulative campaigns, support whistleblowers and make educational materials accessible without blaming ordinary audiences.",
+          "linkText": "Unmasking Influence Operations in the Philippines",
+          "url": "https://shows.acast.com/teka-teka/episodes/4a52aca3-4f6f-4a4a-9f67-af4600766ef8"
+        }
+      ],
+      "podcast": {
+        "acastUrl": "https://shows.acast.com/teka-teka/episodes/4a52aca3-4f6f-4a4a-9f67-af4600766ef8",
+        "spotifyUrl": "https://open.spotify.com/episode/0QS4EesPZ2VHqS2VEyOzo2",
+        "preferred": "acast"
+      }
+    },
+    {
+      "id": "seneca-falls-convention-1848",
+      "title": "A gathering for women’s rights",
+      "year": 1848,
+      "dateLabel": "",
+      "detail": "On July 19–20, about 300 people gathered at the Wesleyan Chapel in Seneca Falls, New York, for the first ever women’s rights convention. One hundred women and men signed its Declaration of Sentiments.",
+      "category": "Rights and social change",
+      "illustration": {
+        "description": "A symbolic convention scene: a woman in a full nineteenth-century skirt addresses listeners from a wooden lectern, with benches in the foreground.",
+        "paths": [
+          {
+            "d": "M34 143 L34 52 Q34 30 56 30 L184 30 Q206 30 206 52 L206 143 Z",
+            "fill": "#fbf5e5"
+          },
+          {
+            "d": "M53 91 L53 61 A13 13 0 0 1 79 61 L79 91 Z M161 91 L161 61 A13 13 0 0 1 187 61 L187 91 Z",
+            "fill": "#b6c6b7"
+          },
+          {
+            "d": "M101 56 A10 11 0 1 0 121 56 A10 11 0 1 0 101 56 Z",
+            "fill": "#e7b6a2"
+          },
+          {
+            "d": "M101 54 Q99 39 111 40 Q125 40 123 57 L117 52 Q109 55 105 48 L104 56 Z",
+            "fill": "#c8bba4"
+          },
+          {
+            "d": "M105 69 L117 69 L126 90 L137 125 Q111 136 85 125 L98 91 Z",
+            "fill": "#7e9a7c"
+          },
+          {
+            "d": "M103 73 L88 88 L80 79 L76 83 L87 97 L108 82 M118 75 L131 84 L147 78 L149 83 L130 92 L115 84",
+            "fill": "#e7b6a2"
+          },
+          {
+            "d": "M126 90 L156 90 L153 99 L149 99 L153 132 L132 132 L136 99 L129 99 Z",
+            "fill": "#d8c49c"
+          },
+          {
+            "d": "M45 119 L80 119 L80 128 L45 128 Z M49 128 L49 145 M76 128 L76 145 M161 119 L195 119 L195 128 L161 128 Z M165 128 L165 145 M191 128 L191 145",
+            "fill": "#c8bba4"
+          },
+          {
+            "d": "M49 107 A7 7 0 1 0 63 107 A7 7 0 1 0 49 107 Z M56 115 Q44 116 44 136 L69 136 Q68 117 56 115 Z M173 107 A7 7 0 1 0 187 107 A7 7 0 1 0 173 107 Z M180 115 Q168 117 167 136 L193 136 Q192 117 180 115 Z",
+            "fill": "#a4b9b0"
+          }
+        ]
+      },
+      "points": 3,
+      "source": "https://www.nps.gov/wori/learn/historyculture/the-first-womens-rights-convention.htm",
+      "related": [
+        {
+          "text": "The Seneca Falls organizers drew on networks of relatives, friends and reformers, while their declaration connected equality to education, earnings, property and family life. That offers a historical connection to Want social change? Be in touch with the Moveable Middle (Part 1), in which Mika Ortega explains why some persuadable Filipinos find human rights distant from daily life, and why advocates need to make those rights personal and participation approachable.",
+          "linkText": "Want social change? Be in touch with the Moveable Middle (Part 1)",
+          "url": "https://shows.acast.com/teka-teka/episodes/6576d9d81585de0012bd9306"
+        }
+      ],
+      "podcast": {
+        "acastUrl": "https://shows.acast.com/teka-teka/episodes/6576d9d81585de0012bd9306",
+        "spotifyUrl": "https://open.spotify.com/episode/016S6LxghV3gZVX8F8mJ66",
+        "preferred": "acast"
+      }
+    },
+    {
+      "id": "ford-five-dollar-day-1914",
+      "title": "Ford’s five-dollar day",
+      "year": 1914,
+      "dateLabel": "",
+      "detail": "Facing heavy worker turnover, Henry Ford announced an eight-hour workday and a five-dollar daily pay plan that included conditional profit sharing—more than double the previous daily wage.",
+      "category": "Work and labor",
+      "illustration": {
+        "description": "An early Model T beside a large factory clock and a pay envelope, linking automobile production with shorter shifts and higher pay.",
+        "paths": [
+          {
+            "d": "M153 42 A27 27 0 1 0 207 42 A27 27 0 1 0 153 42 Z",
+            "fill": "#f1d591"
+          },
+          {
+            "d": "M180 23 L180 42 L165 51 M180 18 L180 21 M201 42 L204 42 M180 63 L180 66 M156 42 L159 42",
+            "fill": "none"
+          },
+          {
+            "d": "M35 109 L40 86 L93 86 L104 108 L162 108 L173 126 L30 126 L30 114 Z",
+            "fill": "#a4b9b0"
+          },
+          {
+            "d": "M44 86 L44 57 L95 57 L103 86 Z M38 54 L100 54 L105 61 L36 61 Z",
+            "fill": "#c8bba4"
+          },
+          {
+            "d": "M51 65 L51 83 L72 83 L72 65 Z M78 65 L78 83 L95 83 L91 65 Z",
+            "fill": "#fbf5e5"
+          },
+          {
+            "d": "M42 130 A17 17 0 1 0 76 130 A17 17 0 1 0 42 130 Z M131 130 A17 17 0 1 0 165 130 A17 17 0 1 0 131 130 Z",
+            "fill": "#c8bba4"
+          },
+          {
+            "d": "M59 117 L59 143 M46 130 L72 130 M50 121 L68 139 M50 139 L68 121 M148 117 L148 143 M135 130 L161 130 M139 121 L157 139 M139 139 L157 121",
+            "fill": "none"
+          },
+          {
+            "d": "M106 109 L106 96 L156 96 L162 108 M115 99 L115 105 M124 99 L124 105 M133 99 L133 105 M142 99 L142 105",
+            "fill": "#b6c6b7"
+          },
+          {
+            "d": "M173 94 L215 94 L215 126 L173 126 Z",
+            "fill": "#e8b44e"
+          },
+          {
+            "d": "M174 95 L194 111 L214 95",
+            "fill": "none"
+          }
+        ]
+      },
+      "points": 3,
+      "source": "https://www.pbs.org/wgbh/americanexperience/films/henryford/",
+      "related": [
+        {
+          "text": "Ford used higher pay and shorter shifts to address workers leaving exhausting assembly-line jobs, although the extra pay came with intrusive conditions on employees’ private lives. That history raises a question explored in Cultivating a work culture that you want: what values do workplace policies actually put into practice? Hear Jackie Cañiza examine the reasoning behind return-to-office mandates, alongside a PumaPodcast colleague’s account of how recruitment conveyed the company’s culture.",
+          "linkText": "Cultivating a work culture that you want",
+          "url": "https://shows.acast.com/teka-teka/episodes/64279129fe706300111403d0"
+        }
+      ],
+      "podcast": {
+        "acastUrl": "https://shows.acast.com/teka-teka/episodes/64279129fe706300111403d0",
+        "spotifyUrl": "https://open.spotify.com/episode/696szlSxLTeVIJSe7hL7xR",
+        "preferred": "acast"
+      }
+    },
+    {
+      "id": "diamond-sutra-printed-scroll",
+      "title": "A sutra for distribution",
+      "year": 868,
+      "dateLabel": "",
+      "detail": "Wang Jie sponsors a Chinese Diamond Sutra scroll for wide distribution in his parents’ names. Its dated inscription makes it the earliest surviving complete printed book bearing a date.",
+      "category": "Books and reading",
+      "illustration": {
+        "description": "A partially unrolled Chinese Buddhist scroll with a stylized seated Buddha frontispiece and vertical text marks, beside a wood printing block.",
+        "paths": [
+          {
+            "d": "M42 48 L190 48 Q201 48 201 60 L201 111 Q201 124 188 124 L43 124 Z",
+            "fill": "#f1d591"
+          },
+          {
+            "d": "M42 48 C25 48 25 63 40 65 L40 115 C24 115 24 133 42 133 C54 133 56 123 56 115 L56 61 C56 53 51 48 42 48 Z",
+            "fill": "#d8c49c"
+          },
+          {
+            "d": "M188 48 C207 48 213 60 204 68 L204 118 C214 111 216 102 216 91 L216 61 C216 45 198 39 188 48 Z",
+            "fill": "#c8bba4"
+          },
+          {
+            "d": "M68 59 L107 59 L107 111 L68 111 Z",
+            "fill": "#fbf5e5"
+          },
+          {
+            "d": "M80 73 A8 8 0 1 0 96 73 A8 8 0 1 0 80 73 Z M83 83 Q75 89 76 99 L70 105 Q87 112 104 105 L98 99 Q99 89 92 83 Z",
+            "fill": "#b6c6b7"
+          },
+          {
+            "d": "M84 87 L89 98 L98 103 M77 102 L88 97 M118 62 L118 72 M118 78 L118 89 M118 96 L118 108 M131 62 L131 80 M131 87 L131 98 M144 62 L144 73 M144 81 L144 108 M157 62 L157 83 M157 91 L157 106 M170 62 L170 74 M170 82 L170 99 M183 62 L183 83",
+            "fill": "none"
+          },
+          {
+            "d": "M87 132 L155 132 L173 148 L105 148 Z M105 148 L173 148 L173 156 L105 156 Z M87 132 L105 148 L105 156 L87 140 Z",
+            "fill": "#d8c49c"
+          },
+          {
+            "d": "M102 136 L114 144 M114 136 L126 144 M127 136 L139 144 M140 136 L152 144",
+            "fill": "none"
+          }
+        ]
+      },
+      "points": 3,
+      "source": "https://idp.bl.uk/discover/learning/buddhism-on-the-silk-roads/collection-items/",
+      "related": [
+        {
+          "text": "The Diamond Sutra’s inscription records a sponsor’s intention to distribute the text widely—a useful starting point for thinking about who gets access to books. In National Book Week: Why the Philippines has a reading crisis, Gillian Reyes of the National Book Development Board explains how cost, reading environments and community support shape Filipino reading habits. Listen for how Book Nooks and translations into local languages aim to bring books closer to their readers.",
+          "linkText": "National Book Week: Why the Philippines has a reading crisis",
+          "url": "https://shows.acast.com/teka-teka/episodes/69292a9fc4da9138ec64c42b"
+        }
+      ],
+      "podcast": {
+        "acastUrl": "https://shows.acast.com/teka-teka/episodes/69292a9fc4da9138ec64c42b",
+        "spotifyUrl": "https://open.spotify.com/episode/70xUK2pyceQWKSM6XbuA9A",
+        "preferred": "acast"
+      }
+    }
+  ]
+}
