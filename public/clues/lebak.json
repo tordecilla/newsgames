@@ -1,0 +1,35 @@
+{
+  "id": "lebak",
+  "editionDate": "2026-11-25",
+  "category": "Off the beaten path",
+  "answer": "Lebak",
+  "aliases": [
+    "lebak",
+    "lebak sultan kudarat",
+    "municipality of lebak",
+    "lebak katunggan coastal ecopark",
+    "lebak katunggan coastal eco park"
+  ],
+  "prompt": "Name this municipality.",
+  "type": "A municipality",
+  "clues": [
+    "A local restoration effort here once exchanged rice for planting mangroves.",
+    "A forest guardian here, nicknamed Batoy, is known as a walking mangrove encyclopedia.",
+    "The episode describes a mangrove forest here recovering from about 400 to almost 1,200 hectares.",
+    "You will find this coastal municipality in Sultan Kudarat, Mindanao.",
+    "Its Katunggan Coastal Eco-Park shares its name. Five letters: L _ _ _ K."
+  ],
+  "connections": [
+    "The story describes a Rice for Mangrove project that helped encourage community participation.",
+    "Batoy patrols the forest and guides visitors through the mangroves.",
+    "These figures describe the forest’s recovery at the time of the 2023 reporting.",
+    "The episode locates Lebak in the province of Sultan Kudarat.",
+    "Lebak Katunggan Coastal Eco-Park gives the municipality its place in the story."
+  ],
+  "explanation": "Lebak is the Sultan Kudarat municipality at the heart of this mangrove story. Batoy and his community help protect a forest that provides habitat, livelihoods and a buffer from strong waves.",
+  "episode": "A tsunami killed his relatives. Now he guards mangroves with his life",
+  "url": "https://shows.acast.com/teka-teka/episodes/65264e6fac8f7d0012b76623",
+  "spotifyUrl": "https://open.spotify.com/episode/3D1u5YqmPsjSxeqbFWuuyX",
+  "date": "10 October 2023",
+  "title": "Teka, Ano ’To?"
+}

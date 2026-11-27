@@ -1,0 +1,46 @@
+{
+  "id": "clue-f7ba8e86-cfa0-4ce4-b61e-398782bcfcbd-2bec535098f620e4",
+  "title": "Leftover donations",
+  "editionDate": "2026-11-28",
+  "answer": "Isko Moreno",
+  "aliases": [
+    "Isko Moreno",
+    "Isko Moreno Domagoso",
+    "Francisco Domagoso",
+    "Francisco Moreno Domagoso"
+  ],
+  "prompt": "Which Filipino politician is this?",
+  "type": "guessing",
+  "category": "Person",
+  "explanation": "Isko Moreno’s admission that he kept unused donations from his unsuccessful 2016 Senate campaign is the starting point of this January 2022 Teka Teka episode. He said he declared the money as income and paid taxes. Listen to explore the episode’s questions about campaign donations, personal enrichment and the influence of donors.",
+  "clues": [
+    "His declared net worth rose from about ₱7.5 million in 2007 to more than ₱70 million by October 2021.",
+    "His unsuccessful 2016 Senate campaign became the subject of questions about money left after an election.",
+    "In January 2022, he acknowledged keeping over ₱50 million in unused campaign donations and said he had paid taxes on the money.",
+    "When that controversy surfaced, he was serving as mayor of Manila while seeking the presidency.",
+    "He was Aksyon Demokratiko’s presidential standard-bearer who discussed the retained donations during Jessica Soho’s January 2022 presidential interviews."
+  ],
+  "connections": [
+    "Philstar reported the two declared net-worth figures, providing an indirect financial connection to Moreno.",
+    "The donations at issue came from Moreno’s failed 2016 senatorial bid.",
+    "Moreno acknowledged retaining the funds and defended his action by citing his tax payments.",
+    "The January 2022 report identifies Moreno as Manila’s mayor and a presidential aspirant.",
+    "His party affiliation and the named televised interview together make the identification explicit and fair."
+  ],
+  "clueSources": [
+    "https://www.philstar.com/headlines/2022/01/23/2155872/moreno-admits-keeping-p50-million-excess-campaign-funds-2016",
+    "https://www.philstar.com/headlines/2022/01/23/2155872/moreno-admits-keeping-p50-million-excess-campaign-funds-2016",
+    "https://www.philstar.com/headlines/2022/01/23/2155872/moreno-admits-keeping-p50-million-excess-campaign-funds-2016",
+    "https://www.philstar.com/headlines/2022/01/23/2155872/moreno-admits-keeping-p50-million-excess-campaign-funds-2016",
+    "https://www.philstar.com/headlines/2022/01/23/2155872/moreno-admits-keeping-p50-million-excess-campaign-funds-2016"
+  ],
+  "episode": "Are politicians allowed to keep excess campaign donations?",
+  "date": "January 24, 2022",
+  "url": "https://shows.acast.com/teka-teka/episodes/56bd3985-a23b-4c52-bb75-ae2800a16bc9",
+  "spotifyUrl": "https://open.spotify.com/episode/2o0aNbpTKe564Ri6oSW8lw",
+  "podcast": {
+    "acastUrl": "https://shows.acast.com/teka-teka/episodes/56bd3985-a23b-4c52-bb75-ae2800a16bc9",
+    "spotifyUrl": "https://open.spotify.com/episode/2o0aNbpTKe564Ri6oSW8lw",
+    "preferred": "acast"
+  }
+}
