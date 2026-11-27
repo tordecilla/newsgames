@@ -21,6 +21,6 @@ test('platform preference changes the episode inline link and keeps both listeni
 test('sharing uses the stable quiz URL and shares scores without historical answers',()=>{
  const puzzle=JSON.parse(readFileSync(new URL('../public/puzzles/turning-points.json',import.meta.url))),answers=puzzle.events.map((event,index)=>({correct:index!==1,points:index!==1?event.points:0}));
  const link=quizShareData(puzzle,answers,'https://quiz.example',false),results=quizShareData(puzzle,answers,'https://quiz.example',true);
- assert.equal(link.title,SITE_TITLE);assert.equal(link.url,`https://quiz.example/?puzzle=${puzzle.id}`);assert.ok(!link.text.includes('correct'));
+ assert.equal(link.title,SITE_TITLE);assert.equal(link.url,`https://quiz.example/games/flashback/?puzzle=${puzzle.id}`);assert.ok(!link.text.includes('correct'));
  assert.match(results.text,/7 of 8 correct/);assert.ok(results.text.includes('🟩🟥🟩'));assert.ok(!results.text.includes(puzzle.events[0].detail));assert.ok(!results.text.includes(puzzle.events[0].title));
 });

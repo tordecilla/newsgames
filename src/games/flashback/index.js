@@ -1,11 +1,13 @@
-import './style.css';
-import { art } from './art.js';
-import { pointsFor, maxScore, ordered, evaluatePlacement, validatePuzzle } from './engine.js';
-import {editionsByDate,formatEditionDate} from './editions.js';
-import {podcastLinksHtml} from './podcast-links.js';
-import {SITE_TITLE,sharingHtml,bindSharing,quizShareData} from './sharing.js';
-import {relatedCopyHtml} from './related-copy.js';
-import {appPath,quizHref} from './app-paths.js';
+import '../../style.css';
+import '../../game-navigation.css';
+import { art } from '../../art.js';
+import { pointsFor, maxScore, ordered, evaluatePlacement, validatePuzzle } from '../../engine.js';
+import {editionsByDate,formatEditionDate} from '../../editions.js';
+import {podcastLinksHtml} from '../../podcast-links.js';
+import {SITE_TITLE,sharingHtml,bindSharing,quizShareData} from '../../sharing.js';
+import {relatedCopyHtml} from '../../related-copy.js';
+import {appPath,quizHref} from '../../app-paths.js';
+import {gamesNavigationHtml,editionNavigationHtml} from '../../game-navigation.js';
 
 const $ = s => document.querySelector(s);
 const esc = value => String(value).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -29,6 +31,7 @@ function render() {
  const count = state.answers.length, complete = count === puzzle.events.length;
  document.title = `${puzzle.title} — ${SITE_TITLE}`;
  $('#app').innerHTML = `<main class="quiz ${complete?'complete':''}">
+  ${gamesNavigationHtml('flashback')}
   <header class="quiz-header"><div class="quiz-brand"><img class="quiz-brand-logo" src="${appPath('brand/pumapodcast-logo-black.png')}" width="157" height="81" alt="PumaPodcast"><h1>${SITE_TITLE}</h1></div></header>
   ${editionNavigation()}
   <h2 class="quiz-edition-title">${esc(puzzle.title)}</h2>
@@ -45,7 +48,8 @@ function render() {
 function editionNavigation(){
  const index=editions.findIndex(edition=>edition.id===puzzle.id);if(index<0)return '';
  const older=editions[index+1],newer=editions[index-1];
- return `<nav class="edition-navigation" aria-label="Quiz editions">${older?`<a class="edition-older" rel="prev" href="${esc(quizHref(older.id))}" aria-label="Older edition: ${esc(formatEditionDate(older.date))}">&#8592; Older</a>`:'<span class="edition-unavailable" aria-disabled="true">&#8592; Older</span>'}<label for="edition-date"><span>Edition</span><select id="edition-date" aria-label="Edition date">${editions.map(edition=>`<option value="${esc(edition.id)}" ${edition.id===puzzle.id?'selected':''}>${esc(formatEditionDate(edition.date))}</option>`).join('')}</select></label>${newer?`<a class="edition-newer" rel="next" href="${esc(quizHref(newer.id))}" aria-label="Newer edition: ${esc(formatEditionDate(newer.date))}">Newer &#8594;</a>`:'<span class="edition-unavailable" aria-disabled="true">Newer &#8594;</span>'}</nav>`;
+ const item=edition=>edition?{href:quizHref(edition.id),label:formatEditionDate(edition.date)}:null;
+ return editionNavigationHtml({id:'edition-date',label:'Edition date',options:editions.map(edition=>({value:edition.id,label:formatEditionDate(edition.date),selected:edition.id===puzzle.id})),previous:item(older),next:item(newer)});
 }
 function clue() {
  const index=state.answers.length, event=puzzle.events[index];
