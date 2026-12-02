@@ -5,7 +5,6 @@ import {appPath,gameHref} from '../../app-paths.js';
 import {gamesNavigationHtml} from '../../game-navigation.js';
 document.title='NewsGames';
 const games=[
- {id:'highest-to-lowest',title:'Highest to Lowest',publisher:'NewsGames',description:'Five agencies. Arrange their budgets from largest to smallest.',action:'Put them in order',type:'Budget ordering puzzle'},
  {id:'budget',title:'Higher or Lower',publisher:'NewsGames',description:'Five budgets. Four guesses. Which gets more?',action:'Play the latest puzzle',type:'Budget puzzle'},
  {id:'flashback',title:'PumaFlashback',publisher:'PumaPodcast',description:'Find each story’s place in history.',action:'Play Flashback',type:'History puzzle'},
  {id:'clues',title:'Teka, Ano ’To?',publisher:'PumaPodcast',description:'Five clues. One answer. Make the connection.',action:'Play the clue game',type:'Clue puzzle'},

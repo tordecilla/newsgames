@@ -1,6 +1,6 @@
 import {appPath,gameHref} from './app-paths.js';
 const esc=value=>String(value).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-export const GAME_NAMES={flashback:'PumaFlashback',clues:'Teka, Ano ’To?',budget:'Higher or Lower','highest-to-lowest':'Highest to Lowest'};
+export const GAME_NAMES={flashback:'PumaFlashback',clues:'Teka, Ano ’To?',budget:'Higher or Lower'};
 export const GAME_TITLES={flashback:'PumaFlashback: The PumaPodcast History Quiz',clues:'Teka, Ano ’To? The PumaPodcast Clue Game'};
 export function gamesNavigationHtml(active){
  return `<header class="newsgames-header"><a class="newsgames-wordmark" href="${esc(appPath())}" aria-label="NewsGames home"><img class="newsgames-logo" src="${esc(appPath('brand/newsgames-logo.svg'))}" width="170" height="38" alt="NewsGames"></a><nav class="games-navigation" aria-label="NewsGames">${Object.entries(GAME_NAMES).map(([id,label])=>`<a href="${esc(gameHref(id))}" ${id===active?'aria-current="page"':''}>${esc(label)}</a>`).join('')}</nav></header>`;
