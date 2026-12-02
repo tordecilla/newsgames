@@ -1,0 +1,80 @@
+﻿/* Higher or Lower uses the shared NewsGames typography and a white page. */
+.budget-game{max-width:1120px;color:#363b33;padding-bottom:30px}
+.budget-game button{font-family:Barlow,sans-serif;cursor:pointer;touch-action:manipulation}
+.budget-game button:focus-visible{outline:2px solid #555c50;outline-offset:4px}
+.budget-heading{display:flex;justify-content:space-between;align-items:center;gap:35px;padding:26px 0 24px;border-bottom:1px solid #d7d9d2}
+.budget-game .quiz-header{border:0;padding:0;min-height:0;height:auto;flex:1}
+.budget-game .quiz-brand{display:block;max-width:none;container-type:normal}
+.budget-game .quiz-header .quiz-brand h1{font:600 46px/1 'Puma Display','Barlow Condensed',sans-serif;color:#292d28;text-transform:none;text-align:left;white-space:normal;max-width:none}
+.budget-game-description{font:13px/1.5 Barlow,sans-serif;color:#777d72;margin-top:7px}
+.budget-game .edition-navigation{display:grid;grid-template-columns:46px minmax(0,270px) 46px;gap:10px;flex:0 1 380px;border:0;padding:0;font-size:11px}
+.budget-game .edition-navigation label{gap:4px}
+.budget-game .edition-navigation label>span{font-size:9px;letter-spacing:.7px}
+.budget-game .edition-navigation select{font-size:12px;border:1px solid #d7d9d2;border-radius:4px;padding:8px 22px 8px 10px;background:#fff;width:100%;color:#363b33}
+.budget-round-heading{display:flex;justify-content:space-between;align-items:center;gap:20px;padding-top:22px}
+.budget-game .quiz-edition-title{font:600 25px/1.1 'Puma Display','Barlow Condensed',sans-serif;color:#363b33;margin:0}
+.budget-round-heading p{font:12px/1.5 Barlow,sans-serif;color:#7c8276;margin-top:5px}
+.rules-button,.replay-button{border:0;background:transparent;padding:7px 0;text-decoration:underline;text-underline-offset:4px;font-size:11px;white-space:nowrap;color:#656c60}
+.budget-status{display:flex;justify-content:space-between;align-items:center;gap:16px;font:11px/1.4 Barlow,sans-serif;color:#7c8276;padding:16px 0 4px}
+.budget-status strong{color:#363b33;font-size:15px}
+.card-viewport{min-width:0;padding:4px;margin:-4px}
+.five-cards{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px;align-items:center;perspective:1000px;transition:grid-template-columns .4s ease,transform .48s cubic-bezier(.22,.68,.18,1);will-change:transform}
+.card-slot{display:grid;grid-template-rows:42px 240px 42px;gap:8px;min-width:0;transition:grid-template-rows .4s ease}
+.card-slot.pair-emphasis{grid-template-rows:42px 310px 42px}
+.card-control{display:flex;align-items:center;justify-content:center;min-height:42px}
+.card-control button{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;max-width:152px;min-height:40px;padding:8px 12px;border:1px solid #c0c5b9;border-radius:5px;background:#fff;color:#363b33;font:500 14px Barlow,sans-serif;transition:background .15s,transform .15s}
+.card-control button:hover{background:#f0f1eb;transform:translateY(-1px)}
+.card-control button span{font-size:20px;line-height:1}
+.budget-card{position:relative;display:flex;flex-direction:column;align-items:center;gap:0;height:100%;min-height:0;padding:17px 12px 14px;text-align:center;border:1px solid #d7d9d2;border-radius:10px;background:#fff;box-shadow:0 3px 9px #282d2506;transition:border-color .3s,box-shadow .3s,background .3s}
+.budget-card.is-current{border-color:#555c50;box-shadow:0 0 0 1px #555c50,0 5px 16px #282d250a}
+.budget-card.is-reference{background:#f7f7f3}
+.card-number{position:absolute;top:12px;left:13px;font:600 15px 'Puma Display','Barlow Condensed',sans-serif;color:#93998b}
+.card-illustration{display:flex;align-items:center;justify-content:center;width:100%;height:65px;flex-shrink:0;padding:8px 0}
+.agency-art{height:42px;width:42px;color:#737b68}
+.pair-emphasis .card-illustration{height:93px;padding:16px 0 10px}
+.pair-emphasis .agency-art{height:62px;width:62px}
+.card-copy{min-width:0;width:100%}
+.card-copy h2{display:flex;align-items:center;justify-content:center;min-height:47px;font:600 20px/1.08 'Puma Display','Barlow Condensed',sans-serif;color:#43493e;margin:0;overflow-wrap:anywhere}
+.pair-emphasis .card-copy h2{font-size:26px;min-height:57px;color:#292d28}
+.card-copy p{min-height:16px;font:10px/1.4 Barlow,sans-serif;color:#8a9182;margin:6px 0 0}
+.full-name{display:none}.mobile-name{display:inline}.pair-emphasis .full-name{display:inline}.pair-emphasis .mobile-name{display:none}
+.card-amount{width:100%;min-width:0;margin-top:auto;padding-top:13px;text-align:center}
+.amount{font:600 26px/1 'Puma Display','Barlow Condensed',sans-serif;color:#363b33;white-space:nowrap;letter-spacing:-.4px}
+.pair-emphasis .amount{font-size:37px}
+.amount-unit{display:block;margin-top:4px;font-size:14px;letter-spacing:0}
+.exact-amount{font:9px/1.4 Barlow,sans-serif;color:#8a9182;margin-top:7px;white-space:nowrap}
+.pair-emphasis .exact-amount{font-size:10px}
+.hidden-amount{font:600 33px/1 'Puma Display','Barlow Condensed',sans-serif;color:#bdc2b5;min-height:45px}
+.pair-emphasis .hidden-amount{font-size:45px;min-height:58px}
+.card-state{display:block;font:9px/1.4 Barlow,sans-serif;color:#71796a;margin-top:7px;min-height:13px}
+.card-state:empty{display:none}.is-wrong .card-state{color:#9b3e2c}
+.card-back-mark{display:grid;place-items:center;height:43px;width:43px;border:1px solid #e4e6df;border-radius:50%;font:600 29px 'Puma Display','Barlow Condensed',sans-serif;color:#bdc2b5}
+.mystery-name{min-height:47px}
+.review-navigation{display:none}
+.decision-area{min-height:65px;padding:12px 0 10px;text-align:center}
+.decision-prompt{font:12px/1.6 Barlow,sans-serif;color:#6c7463;max-width:700px;margin:auto}
+.answer-feedback strong{font:600 22px/1.2 'Puma Display','Barlow Condensed',sans-serif;color:#363b33}
+.answer-feedback p{font:11px/1.5 Barlow,sans-serif;color:#767e6e;margin-top:5px}.wrong-feedback strong{color:#9b3e2c}
+.result-board{text-align:center;padding:16px 0 10px;animation:budget-results .4s ease-out}
+.result-board h2{font:600 28px 'Puma Display','Barlow Condensed',sans-serif}
+.final-score{font:600 44px/1.1 'Puma Display','Barlow Condensed',sans-serif;margin-top:6px}.final-score span{font-size:27px;color:#909886}
+.result-actions{display:flex;justify-content:center;align-items:center;gap:20px;margin-top:12px}
+.next-button{border:1px solid #c0c5b9;border-radius:5px;background:#fff;color:#363b33;padding:10px 18px;font:500 13px Barlow,sans-serif}.next-button:hover{background:#f0f1eb}
+.copy-status{font:11px/1.5 Barlow,sans-serif;white-space:pre-line;margin-top:8px;color:#767e6e}
+.source-note{border-top:1px solid #e0e3d9;padding-top:16px;margin-top:12px;color:#828a78;font:11px/1.5 Barlow,sans-serif}.source-note summary{cursor:pointer}.source-note p{font-size:12px;line-height:1.7;margin:12px 0;max-width:760px}.source-note a{display:inline-block;margin:0 16px 6px 0;text-underline-offset:3px}
+.budget-footer{font:10px Barlow,sans-serif;text-align:center;color:#929989;margin-top:20px}
+.rules-dialog{width:calc(100% - 32px);max-width:420px;padding:30px;border:1px solid #c0c5b9;border-radius:8px;background:#fff;color:#363b33;font-family:Barlow,sans-serif}.rules-dialog::backdrop{background:#363b3355}.rules-dialog h2{font:600 30px 'Puma Display','Barlow Condensed',sans-serif}.rules-dialog ol{padding-left:20px;font-size:14px;line-height:1.7}.rules-dialog p{font-size:13px;line-height:1.7;margin-bottom:18px}#rules-close{position:absolute;right:12px;top:8px;border:0;background:none;font-size:24px}
+.budget-card.just-revealed .card-amount{animation:budget-flip .52s cubic-bezier(.2,.75,.3,1) both;transform-origin:center}.budget-card.just-activated{animation:budget-active .4s ease-out}
+.card-animation{position:absolute;inset:0;pointer-events:none;overflow:hidden;border-radius:inherit}.guess-stamp{position:absolute;top:20%;left:50%;display:grid;place-items:center;width:56px;height:56px;border:1px solid #aeb6a5;border-radius:50%;background:#fff;color:#363b33;font:600 37px 'Puma Display','Barlow Condensed',sans-serif;animation:guess-stamp 1.35s ease-out forwards;z-index:3}.jeer-guess .guess-stamp{font-size:26px;color:#9b3e2c;border-color:#cfac9e}.celebrate-guess .card-animation i{position:absolute;top:35%;left:50%;width:4px;height:9px;background:#b6984e;opacity:0;animation:guess-confetti 1s ease-out var(--delay) both}.celebrate-guess .card-animation i:nth-child(3n){background:#737b68}.celebrate-guess .card-animation i:nth-child(3n + 1){background:#cfbfa0}.budget-card.jeer-guess{animation:guess-jeer .55s ease-in-out,budget-reveal .6s ease-out}.budget-card.celebrate-guess{animation:guess-celebrate .55s ease-out,budget-reveal .6s ease-out}
+@keyframes budget-flip{from{transform:rotateX(-90deg);opacity:0}to{transform:rotateX(0);opacity:1}}@keyframes budget-reveal{0%,40%{border-color:#555c50;background:#f0f1eb}100%{border-color:#d7d9d2}}@keyframes budget-active{from{transform:translateX(-5px)}to{transform:translateX(0)}}@keyframes budget-results{from{opacity:0;transform:translateY(7px)}to{opacity:1;transform:translateY(0)}}@keyframes guess-confetti{0%{opacity:0;transform:rotate(var(--angle)) translateY(0)}15%{opacity:1}100%{opacity:0;transform:rotate(var(--angle)) translateY(calc(-1 * var(--distance))) rotate(150deg)}}@keyframes guess-stamp{0%{opacity:0;transform:translate(-50%,10px) scale(.5)}20%,65%{opacity:1;transform:translate(-50%,0) scale(1)}100%{opacity:0;transform:translate(-50%,-20px) scale(.9)}}@keyframes guess-jeer{0%,100%{transform:translateX(0) rotate(0)}20%,60%{transform:translateX(-5px) rotate(-2deg)}40%,80%{transform:translateX(5px) rotate(2deg)}}@keyframes guess-celebrate{0%,100%{transform:translateY(0)}40%{transform:translateY(-8px)}70%{transform:translateY(2px)}}
+@media(min-width:601px) and (max-width:850px){.budget-heading{gap:20px}.budget-game .quiz-header .quiz-brand h1{font-size:38px}.budget-game .edition-navigation{flex-basis:320px;grid-template-columns:35px minmax(0,1fr) 35px;gap:7px}.five-cards{gap:9px}.card-slot{grid-template-rows:42px 228px 42px}.card-slot.pair-emphasis{grid-template-rows:42px 292px 42px}.budget-card{padding:15px 7px 12px}.card-copy h2{font-size:18px}.pair-emphasis .card-copy h2{font-size:22px}.pair-emphasis .card-illustration{height:76px}.pair-emphasis .agency-art{height:52px;width:52px}.amount{font-size:23px}.pair-emphasis .amount{font-size:31px}.exact-amount,.pair-emphasis .exact-amount{font-size:8px}}
+@media(max-width:600px){.budget-game{max-width:none;padding:0 16px 28px}.budget-heading{display:block;padding:18px 0 16px}.budget-game .quiz-header .quiz-brand h1{font-size:37px}.budget-game-description{font-size:12px;margin-top:4px}.budget-game .edition-navigation{grid-template-columns:40px minmax(0,1fr) 40px;gap:10px;margin-top:14px}.budget-game .edition-navigation label>span{display:none}.budget-game .edition-navigation select{font-size:11px;padding:7px 18px 7px 9px}.budget-round-heading{padding-top:17px;gap:10px}.budget-game .quiz-edition-title{font-size:23px}.budget-round-heading p{font-size:11px;margin-top:4px}.rules-button{font-size:10px}.budget-status{padding:13px 0 4px;font-size:10px}.card-viewport{overflow:hidden}.five-cards{--pan-gap:12px;display:flex;width:100%;gap:var(--pan-gap);align-items:stretch;transform:translateX(calc(var(--pair-start,0) * -1 * (50% + var(--pan-gap) / 2)))}.five-cards .card-slot{display:grid;flex:0 0 calc((100% - var(--pan-gap)) / 2);min-width:0}.card-slot,.card-slot.pair-emphasis{grid-template-rows:40px 270px 40px;gap:7px}.budget-card{padding:15px 9px 13px;border-radius:9px}.card-number{top:11px;left:10px;font-size:14px}.card-illustration,.pair-emphasis .card-illustration{height:73px;padding:12px 0 8px}.agency-art,.pair-emphasis .agency-art{height:49px;width:49px}.card-copy h2,.pair-emphasis .card-copy h2{font-size:23px;min-height:60px}.card-copy p{font-size:9px;min-height:14px;margin-top:5px}.full-name{display:inline}.mobile-name,.pair-emphasis .mobile-name{display:none}.card-amount{padding-top:9px}.amount,.pair-emphasis .amount{font-size:31px}.amount-unit{font-size:14px}.exact-amount,.pair-emphasis .exact-amount{font-size:8px;margin-top:6px}.hidden-amount,.pair-emphasis .hidden-amount{font-size:38px;min-height:47px}.card-state{font-size:8px;margin-top:6px;min-height:11px}.card-control button{width:100%;max-width:none;min-height:40px;font-size:13px;padding:8px;gap:8px}.card-control button span{font-size:21px}.card-back-mark{width:42px;height:42px;font-size:28px}.review-navigation{display:flex;align-items:center;justify-content:center;gap:16px;position:relative;margin-top:8px;font-size:11px;color:#7c8276}.review-navigation>button{display:grid;place-items:center;width:36px;min-height:36px;border:1px solid #d7d9d2;border-radius:5px;background:#fff;font-size:20px;color:#363b33}.review-navigation>button:disabled{color:#c3c8ba;border-color:#eceee7;cursor:default}.review-navigation>.review-current{position:absolute;right:0;bottom:-22px;width:auto;min-height:20px;border:0;font-size:10px;text-decoration:underline;text-underline-offset:3px}.decision-area{min-height:62px;padding:14px 0 8px}.decision-prompt{font-size:11px;line-height:1.6}.answer-feedback strong{font-size:20px}.answer-feedback p{font-size:10px}.source-note{margin-top:12px;font-size:10px;padding-top:14px}.budget-footer{margin-top:18px}.guess-stamp{width:44px;height:44px;font-size:30px}.jeer-guess .guess-stamp{font-size:21px}}
+@media(max-width:350px){.budget-game{padding-left:12px;padding-right:12px}.five-cards{--pan-gap:10px}.budget-game .quiz-header .quiz-brand h1{font-size:34px}.budget-game .edition-navigation{grid-template-columns:34px minmax(0,1fr) 34px;gap:7px}.budget-game .edition-navigation select{font-size:10px}.budget-card{padding-left:7px;padding-right:7px}.card-copy h2,.pair-emphasis .card-copy h2{font-size:21px}.amount,.pair-emphasis .amount{font-size:28px}.exact-amount,.pair-emphasis .exact-amount{font-size:7px}}
+.card-source{position:absolute;top:14px;right:11px;font:9px/1.2 Barlow,sans-serif;color:#6f7766;text-decoration:none}.card-source:hover{text-decoration:underline;text-underline-offset:3px}.card-source span{font-size:8px}.budget-card:not(.is-current):not(.is-reference) .card-source{font-size:8px;right:8px}.budget-card:not(.is-current):not(.is-reference) .card-source span{font-size:7px}
+@media(max-width:600px){.card-source,.budget-card:not(.is-current):not(.is-reference) .card-source{top:12px;right:9px;font-size:8px}.card-source span{font-size:7px}}
+.card-copy h2.long-name{font-size:17px}.card-copy h2.very-long-name{font-size:15px}.pair-emphasis .card-copy h2.long-name{font-size:22px}.pair-emphasis .card-copy h2.very-long-name{font-size:19px}.budget-card:has(.long-name) .card-illustration,.budget-card:has(.very-long-name) .card-illustration{height:62px}.budget-card:has(.very-long-name) .agency-art{width:39px;height:39px}
+@media(max-width:600px){.card-copy h2.long-name,.pair-emphasis .card-copy h2.long-name{font-size:20px;min-height:68px}.card-copy h2.very-long-name,.pair-emphasis .card-copy h2.very-long-name{font-size:17px;min-height:76px}.budget-card:has(.long-name) .card-illustration,.budget-card:has(.very-long-name) .card-illustration{height:57px}.card-copy:has(.very-long-name) p{font-size:8px}}
+@media(max-width:350px){.card-copy h2.long-name,.pair-emphasis .card-copy h2.long-name{font-size:18px}.card-copy h2.very-long-name,.pair-emphasis .card-copy h2.very-long-name{font-size:15px}}
+@media(min-width:601px){.card-slot{grid-template-rows:42px 280px 42px}.card-slot.pair-emphasis{grid-template-rows:42px 340px 42px}}
+@media(max-width:600px){.card-slot,.card-slot.pair-emphasis{grid-template-rows:40px 300px 40px}.card-copy p{display:none}}
+@media(prefers-reduced-motion:reduce){.budget-game *,.budget-game *:before,.budget-game *:after{animation:none!important;transition:none!important}.card-animation{display:none}}
